@@ -1,4 +1,4 @@
-// Padded and checksummed version of: C:/Users/Harry/Downloads/pico-fastboot-rebooter/fastboot_rebooter/build/pico-sdk/src/rp2040/boot_stage2/bs2_default.bin
+// Padded and checksummed version of: /home/aylz/rp2040-fastboot-rebooter/build/pico-sdk/src/rp2040/boot_stage2/bs2_default.bin
 
 .cpu cortex-m0plus
 .thumb
