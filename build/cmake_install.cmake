@@ -1,4 +1,4 @@
-# Install script for directory: /home/aylz/rp2040-fastboot-rebooter
+# Install script for directory: /home/aylz/2350
 
 # Set the install prefix
 if(NOT DEFINED CMAKE_INSTALL_PREFIX)
@@ -39,7 +39,7 @@ endif()
 
 if(NOT CMAKE_INSTALL_LOCAL_ONLY)
   # Include the install script for each subdirectory.
-  include("/home/aylz/rp2040-fastboot-rebooter/build/pico-sdk/cmake_install.cmake")
+  include("/home/aylz/2350/build/pico-sdk/cmake_install.cmake")
 
 endif()
 
@@ -51,5 +51,5 @@ endif()
 
 string(REPLACE ";" "\n" CMAKE_INSTALL_MANIFEST_CONTENT
        "${CMAKE_INSTALL_MANIFEST_FILES}")
-file(WRITE "/home/aylz/rp2040-fastboot-rebooter/build/${CMAKE_INSTALL_MANIFEST}"
+file(WRITE "/home/aylz/2350/build/${CMAKE_INSTALL_MANIFEST}"
      "${CMAKE_INSTALL_MANIFEST_CONTENT}")

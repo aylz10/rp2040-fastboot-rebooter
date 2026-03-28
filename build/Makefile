@@ -57,10 +57,10 @@ RM = /usr/bin/cmake -E rm -f
 EQUALS = =
 
 # The top-level source directory on which CMake was run.
-CMAKE_SOURCE_DIR = /home/aylz/rp2040-fastboot-rebooter
+CMAKE_SOURCE_DIR = /home/aylz/2350
 
 # The top-level build directory on which CMake was run.
-CMAKE_BINARY_DIR = /home/aylz/rp2040-fastboot-rebooter/build
+CMAKE_BINARY_DIR = /home/aylz/2350/build
 
 #=============================================================================
 # Targets provided globally by CMake.
@@ -87,9 +87,9 @@ rebuild_cache/fast: rebuild_cache
 
 # The main all target
 all: cmake_check_build_system
-	$(CMAKE_COMMAND) -E cmake_progress_start /home/aylz/rp2040-fastboot-rebooter/build/CMakeFiles /home/aylz/rp2040-fastboot-rebooter/build//CMakeFiles/progress.marks
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/aylz/2350/build/CMakeFiles /home/aylz/2350/build//CMakeFiles/progress.marks
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 all
-	$(CMAKE_COMMAND) -E cmake_progress_start /home/aylz/rp2040-fastboot-rebooter/build/CMakeFiles 0
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/aylz/2350/build/CMakeFiles 0
 .PHONY : all
 
 # The main clean target
@@ -152,7 +152,7 @@ bs2_default: cmake_check_build_system
 
 # fast build rule for target.
 bs2_default/fast:
-	$(MAKE) $(MAKESILENT) -f pico-sdk/src/rp2040/boot_stage2/CMakeFiles/bs2_default.dir/build.make pico-sdk/src/rp2040/boot_stage2/CMakeFiles/bs2_default.dir/build
+	$(MAKE) $(MAKESILENT) -f pico-sdk/src/rp2350/boot_stage2/CMakeFiles/bs2_default.dir/build.make pico-sdk/src/rp2350/boot_stage2/CMakeFiles/bs2_default.dir/build
 .PHONY : bs2_default/fast
 
 #=============================================================================
@@ -165,7 +165,7 @@ bs2_default_bin: cmake_check_build_system
 
 # fast build rule for target.
 bs2_default_bin/fast:
-	$(MAKE) $(MAKESILENT) -f pico-sdk/src/rp2040/boot_stage2/CMakeFiles/bs2_default_bin.dir/build.make pico-sdk/src/rp2040/boot_stage2/CMakeFiles/bs2_default_bin.dir/build
+	$(MAKE) $(MAKESILENT) -f pico-sdk/src/rp2350/boot_stage2/CMakeFiles/bs2_default_bin.dir/build.make pico-sdk/src/rp2350/boot_stage2/CMakeFiles/bs2_default_bin.dir/build
 .PHONY : bs2_default_bin/fast
 
 #=============================================================================
@@ -178,7 +178,7 @@ bs2_default_library: cmake_check_build_system
 
 # fast build rule for target.
 bs2_default_library/fast:
-	$(MAKE) $(MAKESILENT) -f pico-sdk/src/rp2040/boot_stage2/CMakeFiles/bs2_default_library.dir/build.make pico-sdk/src/rp2040/boot_stage2/CMakeFiles/bs2_default_library.dir/build
+	$(MAKE) $(MAKESILENT) -f pico-sdk/src/rp2350/boot_stage2/CMakeFiles/bs2_default_library.dir/build.make pico-sdk/src/rp2350/boot_stage2/CMakeFiles/bs2_default_library.dir/build
 .PHONY : bs2_default_library/fast
 
 #=============================================================================
@@ -711,29 +711,29 @@ root/pico-sdk/src/common/pico_util/queue.c.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/fastboot_rebooter.dir/build.make CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/common/pico_util/queue.c.s
 .PHONY : root/pico-sdk/src/common/pico_util/queue.c.s
 
-root/pico-sdk/src/rp2040/pico_platform/platform.o: root/pico-sdk/src/rp2040/pico_platform/platform.c.o
-.PHONY : root/pico-sdk/src/rp2040/pico_platform/platform.o
+root/pico-sdk/src/rp2350/pico_platform/platform.o: root/pico-sdk/src/rp2350/pico_platform/platform.c.o
+.PHONY : root/pico-sdk/src/rp2350/pico_platform/platform.o
 
 # target to build an object file
-root/pico-sdk/src/rp2040/pico_platform/platform.c.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/fastboot_rebooter.dir/build.make CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2040/pico_platform/platform.c.o
-.PHONY : root/pico-sdk/src/rp2040/pico_platform/platform.c.o
+root/pico-sdk/src/rp2350/pico_platform/platform.c.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/fastboot_rebooter.dir/build.make CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2350/pico_platform/platform.c.o
+.PHONY : root/pico-sdk/src/rp2350/pico_platform/platform.c.o
 
-root/pico-sdk/src/rp2040/pico_platform/platform.i: root/pico-sdk/src/rp2040/pico_platform/platform.c.i
-.PHONY : root/pico-sdk/src/rp2040/pico_platform/platform.i
+root/pico-sdk/src/rp2350/pico_platform/platform.i: root/pico-sdk/src/rp2350/pico_platform/platform.c.i
+.PHONY : root/pico-sdk/src/rp2350/pico_platform/platform.i
 
 # target to preprocess a source file
-root/pico-sdk/src/rp2040/pico_platform/platform.c.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/fastboot_rebooter.dir/build.make CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2040/pico_platform/platform.c.i
-.PHONY : root/pico-sdk/src/rp2040/pico_platform/platform.c.i
+root/pico-sdk/src/rp2350/pico_platform/platform.c.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/fastboot_rebooter.dir/build.make CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2350/pico_platform/platform.c.i
+.PHONY : root/pico-sdk/src/rp2350/pico_platform/platform.c.i
 
-root/pico-sdk/src/rp2040/pico_platform/platform.s: root/pico-sdk/src/rp2040/pico_platform/platform.c.s
-.PHONY : root/pico-sdk/src/rp2040/pico_platform/platform.s
+root/pico-sdk/src/rp2350/pico_platform/platform.s: root/pico-sdk/src/rp2350/pico_platform/platform.c.s
+.PHONY : root/pico-sdk/src/rp2350/pico_platform/platform.s
 
 # target to generate assembly for a file
-root/pico-sdk/src/rp2040/pico_platform/platform.c.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/fastboot_rebooter.dir/build.make CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2040/pico_platform/platform.c.s
-.PHONY : root/pico-sdk/src/rp2040/pico_platform/platform.c.s
+root/pico-sdk/src/rp2350/pico_platform/platform.c.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/fastboot_rebooter.dir/build.make CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2350/pico_platform/platform.c.s
+.PHONY : root/pico-sdk/src/rp2350/pico_platform/platform.c.s
 
 root/pico-sdk/src/rp2_common/hardware_boot_lock/boot_lock.o: root/pico-sdk/src/rp2_common/hardware_boot_lock/boot_lock.c.o
 .PHONY : root/pico-sdk/src/rp2_common/hardware_boot_lock/boot_lock.o
@@ -783,13 +783,29 @@ root/pico-sdk/src/rp2_common/hardware_clocks/clocks.c.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/fastboot_rebooter.dir/build.make CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/hardware_clocks/clocks.c.s
 .PHONY : root/pico-sdk/src/rp2_common/hardware_clocks/clocks.c.s
 
-root/pico-sdk/src/rp2_common/hardware_divider/divider.o: root/pico-sdk/src/rp2_common/hardware_divider/divider.S.o
+root/pico-sdk/src/rp2_common/hardware_divider/divider.o: root/pico-sdk/src/rp2_common/hardware_divider/divider.c.o
 .PHONY : root/pico-sdk/src/rp2_common/hardware_divider/divider.o
 
 # target to build an object file
-root/pico-sdk/src/rp2_common/hardware_divider/divider.S.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/fastboot_rebooter.dir/build.make CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/hardware_divider/divider.S.o
-.PHONY : root/pico-sdk/src/rp2_common/hardware_divider/divider.S.o
+root/pico-sdk/src/rp2_common/hardware_divider/divider.c.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/fastboot_rebooter.dir/build.make CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/hardware_divider/divider.c.o
+.PHONY : root/pico-sdk/src/rp2_common/hardware_divider/divider.c.o
+
+root/pico-sdk/src/rp2_common/hardware_divider/divider.i: root/pico-sdk/src/rp2_common/hardware_divider/divider.c.i
+.PHONY : root/pico-sdk/src/rp2_common/hardware_divider/divider.i
+
+# target to preprocess a source file
+root/pico-sdk/src/rp2_common/hardware_divider/divider.c.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/fastboot_rebooter.dir/build.make CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/hardware_divider/divider.c.i
+.PHONY : root/pico-sdk/src/rp2_common/hardware_divider/divider.c.i
+
+root/pico-sdk/src/rp2_common/hardware_divider/divider.s: root/pico-sdk/src/rp2_common/hardware_divider/divider.c.s
+.PHONY : root/pico-sdk/src/rp2_common/hardware_divider/divider.s
+
+# target to generate assembly for a file
+root/pico-sdk/src/rp2_common/hardware_divider/divider.c.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/fastboot_rebooter.dir/build.make CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/hardware_divider/divider.c.s
+.PHONY : root/pico-sdk/src/rp2_common/hardware_divider/divider.c.s
 
 root/pico-sdk/src/rp2_common/hardware_gpio/gpio.o: root/pico-sdk/src/rp2_common/hardware_gpio/gpio.c.o
 .PHONY : root/pico-sdk/src/rp2_common/hardware_gpio/gpio.o
@@ -1223,45 +1239,53 @@ root/pico-sdk/src/rp2_common/pico_cxx_options/new_delete.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/fastboot_rebooter.dir/build.make CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_cxx_options/new_delete.cpp.s
 .PHONY : root/pico-sdk/src/rp2_common/pico_cxx_options/new_delete.cpp.s
 
-root/pico-sdk/src/rp2_common/pico_divider/divider_hardware.o: root/pico-sdk/src/rp2_common/pico_divider/divider_hardware.S.o
-.PHONY : root/pico-sdk/src/rp2_common/pico_divider/divider_hardware.o
+root/pico-sdk/src/rp2_common/pico_divider/divider_compiler.o: root/pico-sdk/src/rp2_common/pico_divider/divider_compiler.c.o
+.PHONY : root/pico-sdk/src/rp2_common/pico_divider/divider_compiler.o
 
 # target to build an object file
-root/pico-sdk/src/rp2_common/pico_divider/divider_hardware.S.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/fastboot_rebooter.dir/build.make CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_divider/divider_hardware.S.o
-.PHONY : root/pico-sdk/src/rp2_common/pico_divider/divider_hardware.S.o
+root/pico-sdk/src/rp2_common/pico_divider/divider_compiler.c.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/fastboot_rebooter.dir/build.make CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_divider/divider_compiler.c.o
+.PHONY : root/pico-sdk/src/rp2_common/pico_divider/divider_compiler.c.o
 
-root/pico-sdk/src/rp2_common/pico_double/double_aeabi_rp2040.o: root/pico-sdk/src/rp2_common/pico_double/double_aeabi_rp2040.S.o
-.PHONY : root/pico-sdk/src/rp2_common/pico_double/double_aeabi_rp2040.o
-
-# target to build an object file
-root/pico-sdk/src/rp2_common/pico_double/double_aeabi_rp2040.S.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/fastboot_rebooter.dir/build.make CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_double/double_aeabi_rp2040.S.o
-.PHONY : root/pico-sdk/src/rp2_common/pico_double/double_aeabi_rp2040.S.o
-
-root/pico-sdk/src/rp2_common/pico_double/double_init_rom_rp2040.o: root/pico-sdk/src/rp2_common/pico_double/double_init_rom_rp2040.c.o
-.PHONY : root/pico-sdk/src/rp2_common/pico_double/double_init_rom_rp2040.o
-
-# target to build an object file
-root/pico-sdk/src/rp2_common/pico_double/double_init_rom_rp2040.c.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/fastboot_rebooter.dir/build.make CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_double/double_init_rom_rp2040.c.o
-.PHONY : root/pico-sdk/src/rp2_common/pico_double/double_init_rom_rp2040.c.o
-
-root/pico-sdk/src/rp2_common/pico_double/double_init_rom_rp2040.i: root/pico-sdk/src/rp2_common/pico_double/double_init_rom_rp2040.c.i
-.PHONY : root/pico-sdk/src/rp2_common/pico_double/double_init_rom_rp2040.i
+root/pico-sdk/src/rp2_common/pico_divider/divider_compiler.i: root/pico-sdk/src/rp2_common/pico_divider/divider_compiler.c.i
+.PHONY : root/pico-sdk/src/rp2_common/pico_divider/divider_compiler.i
 
 # target to preprocess a source file
-root/pico-sdk/src/rp2_common/pico_double/double_init_rom_rp2040.c.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/fastboot_rebooter.dir/build.make CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_double/double_init_rom_rp2040.c.i
-.PHONY : root/pico-sdk/src/rp2_common/pico_double/double_init_rom_rp2040.c.i
+root/pico-sdk/src/rp2_common/pico_divider/divider_compiler.c.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/fastboot_rebooter.dir/build.make CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_divider/divider_compiler.c.i
+.PHONY : root/pico-sdk/src/rp2_common/pico_divider/divider_compiler.c.i
 
-root/pico-sdk/src/rp2_common/pico_double/double_init_rom_rp2040.s: root/pico-sdk/src/rp2_common/pico_double/double_init_rom_rp2040.c.s
-.PHONY : root/pico-sdk/src/rp2_common/pico_double/double_init_rom_rp2040.s
+root/pico-sdk/src/rp2_common/pico_divider/divider_compiler.s: root/pico-sdk/src/rp2_common/pico_divider/divider_compiler.c.s
+.PHONY : root/pico-sdk/src/rp2_common/pico_divider/divider_compiler.s
 
 # target to generate assembly for a file
-root/pico-sdk/src/rp2_common/pico_double/double_init_rom_rp2040.c.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/fastboot_rebooter.dir/build.make CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_double/double_init_rom_rp2040.c.s
-.PHONY : root/pico-sdk/src/rp2_common/pico_double/double_init_rom_rp2040.c.s
+root/pico-sdk/src/rp2_common/pico_divider/divider_compiler.c.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/fastboot_rebooter.dir/build.make CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_divider/divider_compiler.c.s
+.PHONY : root/pico-sdk/src/rp2_common/pico_divider/divider_compiler.c.s
+
+root/pico-sdk/src/rp2_common/pico_double/double_aeabi_dcp.o: root/pico-sdk/src/rp2_common/pico_double/double_aeabi_dcp.S.o
+.PHONY : root/pico-sdk/src/rp2_common/pico_double/double_aeabi_dcp.o
+
+# target to build an object file
+root/pico-sdk/src/rp2_common/pico_double/double_aeabi_dcp.S.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/fastboot_rebooter.dir/build.make CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_double/double_aeabi_dcp.S.o
+.PHONY : root/pico-sdk/src/rp2_common/pico_double/double_aeabi_dcp.S.o
+
+root/pico-sdk/src/rp2_common/pico_double/double_conv_m33.o: root/pico-sdk/src/rp2_common/pico_double/double_conv_m33.S.o
+.PHONY : root/pico-sdk/src/rp2_common/pico_double/double_conv_m33.o
+
+# target to build an object file
+root/pico-sdk/src/rp2_common/pico_double/double_conv_m33.S.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/fastboot_rebooter.dir/build.make CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_double/double_conv_m33.S.o
+.PHONY : root/pico-sdk/src/rp2_common/pico_double/double_conv_m33.S.o
+
+root/pico-sdk/src/rp2_common/pico_double/double_fma_dcp.o: root/pico-sdk/src/rp2_common/pico_double/double_fma_dcp.S.o
+.PHONY : root/pico-sdk/src/rp2_common/pico_double/double_fma_dcp.o
+
+# target to build an object file
+root/pico-sdk/src/rp2_common/pico_double/double_fma_dcp.S.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/fastboot_rebooter.dir/build.make CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_double/double_fma_dcp.S.o
+.PHONY : root/pico-sdk/src/rp2_common/pico_double/double_fma_dcp.S.o
 
 root/pico-sdk/src/rp2_common/pico_double/double_math.o: root/pico-sdk/src/rp2_common/pico_double/double_math.c.o
 .PHONY : root/pico-sdk/src/rp2_common/pico_double/double_math.o
@@ -1287,13 +1311,13 @@ root/pico-sdk/src/rp2_common/pico_double/double_math.c.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/fastboot_rebooter.dir/build.make CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_double/double_math.c.s
 .PHONY : root/pico-sdk/src/rp2_common/pico_double/double_math.c.s
 
-root/pico-sdk/src/rp2_common/pico_double/double_v1_rom_shim_rp2040.o: root/pico-sdk/src/rp2_common/pico_double/double_v1_rom_shim_rp2040.S.o
-.PHONY : root/pico-sdk/src/rp2_common/pico_double/double_v1_rom_shim_rp2040.o
+root/pico-sdk/src/rp2_common/pico_double/double_sci_m33.o: root/pico-sdk/src/rp2_common/pico_double/double_sci_m33.S.o
+.PHONY : root/pico-sdk/src/rp2_common/pico_double/double_sci_m33.o
 
 # target to build an object file
-root/pico-sdk/src/rp2_common/pico_double/double_v1_rom_shim_rp2040.S.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/fastboot_rebooter.dir/build.make CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_double/double_v1_rom_shim_rp2040.S.o
-.PHONY : root/pico-sdk/src/rp2_common/pico_double/double_v1_rom_shim_rp2040.S.o
+root/pico-sdk/src/rp2_common/pico_double/double_sci_m33.S.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/fastboot_rebooter.dir/build.make CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_double/double_sci_m33.S.o
+.PHONY : root/pico-sdk/src/rp2_common/pico_double/double_sci_m33.S.o
 
 root/pico-sdk/src/rp2_common/pico_flash/flash.o: root/pico-sdk/src/rp2_common/pico_flash/flash.c.o
 .PHONY : root/pico-sdk/src/rp2_common/pico_flash/flash.o
@@ -1319,37 +1343,21 @@ root/pico-sdk/src/rp2_common/pico_flash/flash.c.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/fastboot_rebooter.dir/build.make CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_flash/flash.c.s
 .PHONY : root/pico-sdk/src/rp2_common/pico_flash/flash.c.s
 
-root/pico-sdk/src/rp2_common/pico_float/float_aeabi_rp2040.o: root/pico-sdk/src/rp2_common/pico_float/float_aeabi_rp2040.S.o
-.PHONY : root/pico-sdk/src/rp2_common/pico_float/float_aeabi_rp2040.o
+root/pico-sdk/src/rp2_common/pico_float/float_common_m33.o: root/pico-sdk/src/rp2_common/pico_float/float_common_m33.S.o
+.PHONY : root/pico-sdk/src/rp2_common/pico_float/float_common_m33.o
 
 # target to build an object file
-root/pico-sdk/src/rp2_common/pico_float/float_aeabi_rp2040.S.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/fastboot_rebooter.dir/build.make CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_float/float_aeabi_rp2040.S.o
-.PHONY : root/pico-sdk/src/rp2_common/pico_float/float_aeabi_rp2040.S.o
+root/pico-sdk/src/rp2_common/pico_float/float_common_m33.S.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/fastboot_rebooter.dir/build.make CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_float/float_common_m33.S.o
+.PHONY : root/pico-sdk/src/rp2_common/pico_float/float_common_m33.S.o
 
-root/pico-sdk/src/rp2_common/pico_float/float_init_rom_rp2040.o: root/pico-sdk/src/rp2_common/pico_float/float_init_rom_rp2040.c.o
-.PHONY : root/pico-sdk/src/rp2_common/pico_float/float_init_rom_rp2040.o
+root/pico-sdk/src/rp2_common/pico_float/float_conv32_vfp.o: root/pico-sdk/src/rp2_common/pico_float/float_conv32_vfp.S.o
+.PHONY : root/pico-sdk/src/rp2_common/pico_float/float_conv32_vfp.o
 
 # target to build an object file
-root/pico-sdk/src/rp2_common/pico_float/float_init_rom_rp2040.c.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/fastboot_rebooter.dir/build.make CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_float/float_init_rom_rp2040.c.o
-.PHONY : root/pico-sdk/src/rp2_common/pico_float/float_init_rom_rp2040.c.o
-
-root/pico-sdk/src/rp2_common/pico_float/float_init_rom_rp2040.i: root/pico-sdk/src/rp2_common/pico_float/float_init_rom_rp2040.c.i
-.PHONY : root/pico-sdk/src/rp2_common/pico_float/float_init_rom_rp2040.i
-
-# target to preprocess a source file
-root/pico-sdk/src/rp2_common/pico_float/float_init_rom_rp2040.c.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/fastboot_rebooter.dir/build.make CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_float/float_init_rom_rp2040.c.i
-.PHONY : root/pico-sdk/src/rp2_common/pico_float/float_init_rom_rp2040.c.i
-
-root/pico-sdk/src/rp2_common/pico_float/float_init_rom_rp2040.s: root/pico-sdk/src/rp2_common/pico_float/float_init_rom_rp2040.c.s
-.PHONY : root/pico-sdk/src/rp2_common/pico_float/float_init_rom_rp2040.s
-
-# target to generate assembly for a file
-root/pico-sdk/src/rp2_common/pico_float/float_init_rom_rp2040.c.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/fastboot_rebooter.dir/build.make CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_float/float_init_rom_rp2040.c.s
-.PHONY : root/pico-sdk/src/rp2_common/pico_float/float_init_rom_rp2040.c.s
+root/pico-sdk/src/rp2_common/pico_float/float_conv32_vfp.S.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/fastboot_rebooter.dir/build.make CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_float/float_conv32_vfp.S.o
+.PHONY : root/pico-sdk/src/rp2_common/pico_float/float_conv32_vfp.S.o
 
 root/pico-sdk/src/rp2_common/pico_float/float_math.o: root/pico-sdk/src/rp2_common/pico_float/float_math.c.o
 .PHONY : root/pico-sdk/src/rp2_common/pico_float/float_math.o
@@ -1375,21 +1383,13 @@ root/pico-sdk/src/rp2_common/pico_float/float_math.c.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/fastboot_rebooter.dir/build.make CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_float/float_math.c.s
 .PHONY : root/pico-sdk/src/rp2_common/pico_float/float_math.c.s
 
-root/pico-sdk/src/rp2_common/pico_float/float_v1_rom_shim_rp2040.o: root/pico-sdk/src/rp2_common/pico_float/float_v1_rom_shim_rp2040.S.o
-.PHONY : root/pico-sdk/src/rp2_common/pico_float/float_v1_rom_shim_rp2040.o
+root/pico-sdk/src/rp2_common/pico_float/float_sci_m33_vfp.o: root/pico-sdk/src/rp2_common/pico_float/float_sci_m33_vfp.S.o
+.PHONY : root/pico-sdk/src/rp2_common/pico_float/float_sci_m33_vfp.o
 
 # target to build an object file
-root/pico-sdk/src/rp2_common/pico_float/float_v1_rom_shim_rp2040.S.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/fastboot_rebooter.dir/build.make CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_float/float_v1_rom_shim_rp2040.S.o
-.PHONY : root/pico-sdk/src/rp2_common/pico_float/float_v1_rom_shim_rp2040.S.o
-
-root/pico-sdk/src/rp2_common/pico_int64_ops/pico_int64_ops_aeabi.o: root/pico-sdk/src/rp2_common/pico_int64_ops/pico_int64_ops_aeabi.S.o
-.PHONY : root/pico-sdk/src/rp2_common/pico_int64_ops/pico_int64_ops_aeabi.o
-
-# target to build an object file
-root/pico-sdk/src/rp2_common/pico_int64_ops/pico_int64_ops_aeabi.S.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/fastboot_rebooter.dir/build.make CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_int64_ops/pico_int64_ops_aeabi.S.o
-.PHONY : root/pico-sdk/src/rp2_common/pico_int64_ops/pico_int64_ops_aeabi.S.o
+root/pico-sdk/src/rp2_common/pico_float/float_sci_m33_vfp.S.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/fastboot_rebooter.dir/build.make CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_float/float_sci_m33_vfp.S.o
+.PHONY : root/pico-sdk/src/rp2_common/pico_float/float_sci_m33_vfp.S.o
 
 root/pico-sdk/src/rp2_common/pico_malloc/malloc.o: root/pico-sdk/src/rp2_common/pico_malloc/malloc.c.o
 .PHONY : root/pico-sdk/src/rp2_common/pico_malloc/malloc.o
@@ -1414,14 +1414,6 @@ root/pico-sdk/src/rp2_common/pico_malloc/malloc.s: root/pico-sdk/src/rp2_common/
 root/pico-sdk/src/rp2_common/pico_malloc/malloc.c.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/fastboot_rebooter.dir/build.make CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_malloc/malloc.c.s
 .PHONY : root/pico-sdk/src/rp2_common/pico_malloc/malloc.c.s
-
-root/pico-sdk/src/rp2_common/pico_mem_ops/mem_ops_aeabi.o: root/pico-sdk/src/rp2_common/pico_mem_ops/mem_ops_aeabi.S.o
-.PHONY : root/pico-sdk/src/rp2_common/pico_mem_ops/mem_ops_aeabi.o
-
-# target to build an object file
-root/pico-sdk/src/rp2_common/pico_mem_ops/mem_ops_aeabi.S.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/fastboot_rebooter.dir/build.make CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_mem_ops/mem_ops_aeabi.S.o
-.PHONY : root/pico-sdk/src/rp2_common/pico_mem_ops/mem_ops_aeabi.S.o
 
 root/pico-sdk/src/rp2_common/pico_platform_common/common.o: root/pico-sdk/src/rp2_common/pico_platform_common/common.c.o
 .PHONY : root/pico-sdk/src/rp2_common/pico_platform_common/common.o
@@ -1765,9 +1757,9 @@ help:
 	@echo "... root/pico-sdk/src/common/pico_util/queue.o"
 	@echo "... root/pico-sdk/src/common/pico_util/queue.i"
 	@echo "... root/pico-sdk/src/common/pico_util/queue.s"
-	@echo "... root/pico-sdk/src/rp2040/pico_platform/platform.o"
-	@echo "... root/pico-sdk/src/rp2040/pico_platform/platform.i"
-	@echo "... root/pico-sdk/src/rp2040/pico_platform/platform.s"
+	@echo "... root/pico-sdk/src/rp2350/pico_platform/platform.o"
+	@echo "... root/pico-sdk/src/rp2350/pico_platform/platform.i"
+	@echo "... root/pico-sdk/src/rp2350/pico_platform/platform.s"
 	@echo "... root/pico-sdk/src/rp2_common/hardware_boot_lock/boot_lock.o"
 	@echo "... root/pico-sdk/src/rp2_common/hardware_boot_lock/boot_lock.i"
 	@echo "... root/pico-sdk/src/rp2_common/hardware_boot_lock/boot_lock.s"
@@ -1775,6 +1767,8 @@ help:
 	@echo "... root/pico-sdk/src/rp2_common/hardware_clocks/clocks.i"
 	@echo "... root/pico-sdk/src/rp2_common/hardware_clocks/clocks.s"
 	@echo "... root/pico-sdk/src/rp2_common/hardware_divider/divider.o"
+	@echo "... root/pico-sdk/src/rp2_common/hardware_divider/divider.i"
+	@echo "... root/pico-sdk/src/rp2_common/hardware_divider/divider.s"
 	@echo "... root/pico-sdk/src/rp2_common/hardware_gpio/gpio.o"
 	@echo "... root/pico-sdk/src/rp2_common/hardware_gpio/gpio.i"
 	@echo "... root/pico-sdk/src/rp2_common/hardware_gpio/gpio.s"
@@ -1829,31 +1823,28 @@ help:
 	@echo "... root/pico-sdk/src/rp2_common/pico_cxx_options/new_delete.o"
 	@echo "... root/pico-sdk/src/rp2_common/pico_cxx_options/new_delete.i"
 	@echo "... root/pico-sdk/src/rp2_common/pico_cxx_options/new_delete.s"
-	@echo "... root/pico-sdk/src/rp2_common/pico_divider/divider_hardware.o"
-	@echo "... root/pico-sdk/src/rp2_common/pico_double/double_aeabi_rp2040.o"
-	@echo "... root/pico-sdk/src/rp2_common/pico_double/double_init_rom_rp2040.o"
-	@echo "... root/pico-sdk/src/rp2_common/pico_double/double_init_rom_rp2040.i"
-	@echo "... root/pico-sdk/src/rp2_common/pico_double/double_init_rom_rp2040.s"
+	@echo "... root/pico-sdk/src/rp2_common/pico_divider/divider_compiler.o"
+	@echo "... root/pico-sdk/src/rp2_common/pico_divider/divider_compiler.i"
+	@echo "... root/pico-sdk/src/rp2_common/pico_divider/divider_compiler.s"
+	@echo "... root/pico-sdk/src/rp2_common/pico_double/double_aeabi_dcp.o"
+	@echo "... root/pico-sdk/src/rp2_common/pico_double/double_conv_m33.o"
+	@echo "... root/pico-sdk/src/rp2_common/pico_double/double_fma_dcp.o"
 	@echo "... root/pico-sdk/src/rp2_common/pico_double/double_math.o"
 	@echo "... root/pico-sdk/src/rp2_common/pico_double/double_math.i"
 	@echo "... root/pico-sdk/src/rp2_common/pico_double/double_math.s"
-	@echo "... root/pico-sdk/src/rp2_common/pico_double/double_v1_rom_shim_rp2040.o"
+	@echo "... root/pico-sdk/src/rp2_common/pico_double/double_sci_m33.o"
 	@echo "... root/pico-sdk/src/rp2_common/pico_flash/flash.o"
 	@echo "... root/pico-sdk/src/rp2_common/pico_flash/flash.i"
 	@echo "... root/pico-sdk/src/rp2_common/pico_flash/flash.s"
-	@echo "... root/pico-sdk/src/rp2_common/pico_float/float_aeabi_rp2040.o"
-	@echo "... root/pico-sdk/src/rp2_common/pico_float/float_init_rom_rp2040.o"
-	@echo "... root/pico-sdk/src/rp2_common/pico_float/float_init_rom_rp2040.i"
-	@echo "... root/pico-sdk/src/rp2_common/pico_float/float_init_rom_rp2040.s"
+	@echo "... root/pico-sdk/src/rp2_common/pico_float/float_common_m33.o"
+	@echo "... root/pico-sdk/src/rp2_common/pico_float/float_conv32_vfp.o"
 	@echo "... root/pico-sdk/src/rp2_common/pico_float/float_math.o"
 	@echo "... root/pico-sdk/src/rp2_common/pico_float/float_math.i"
 	@echo "... root/pico-sdk/src/rp2_common/pico_float/float_math.s"
-	@echo "... root/pico-sdk/src/rp2_common/pico_float/float_v1_rom_shim_rp2040.o"
-	@echo "... root/pico-sdk/src/rp2_common/pico_int64_ops/pico_int64_ops_aeabi.o"
+	@echo "... root/pico-sdk/src/rp2_common/pico_float/float_sci_m33_vfp.o"
 	@echo "... root/pico-sdk/src/rp2_common/pico_malloc/malloc.o"
 	@echo "... root/pico-sdk/src/rp2_common/pico_malloc/malloc.i"
 	@echo "... root/pico-sdk/src/rp2_common/pico_malloc/malloc.s"
-	@echo "... root/pico-sdk/src/rp2_common/pico_mem_ops/mem_ops_aeabi.o"
 	@echo "... root/pico-sdk/src/rp2_common/pico_platform_common/common.o"
 	@echo "... root/pico-sdk/src/rp2_common/pico_platform_common/common.i"
 	@echo "... root/pico-sdk/src/rp2_common/pico_platform_common/common.s"

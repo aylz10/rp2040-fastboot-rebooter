@@ -1,10 +1,10 @@
 # Hashes of file build rules.
-06fdc034b9b764cf8001aa02b0af7f86 /home/aylz/rp2040-fastboot-rebooter/generated/ws2812.pio.h
-6a03bafcbd12a5a7f9178c24504fc60f CMakeFiles/fastboot_rebooter_ws2812_pio_h
-2549efb619c2bd3dd46699c6b6e21684 pico-sdk/src/rp2040/boot_stage2/CMakeFiles/bs2_default_bin
-67e0cdd62a8fc1dfdc976f612c9b7ab9 pico-sdk/src/rp2040/boot_stage2/bs2_default.bin
-6793a0f683a1271d6be8385a19ff454f pico-sdk/src/rp2040/boot_stage2/bs2_default_padded_checksummed.S
-24dec39ce327e0bde88f5de6ddc7d200 pico-sdk/src/rp2_common/pico_cyw43_driver/CMakeFiles/cyw43_driver_picow_cyw43_bus_pio_spi_pio_h
-72dc51d7f65dba9c0f6e78ec9f2efafa pico-sdk/src/rp2_common/pico_cyw43_driver/cyw43_bus_pio_spi.pio.h
-e062111dff215be846c33fe65f1ed5df pico-sdk/src/rp2_common/pico_status_led/CMakeFiles/pico_status_led_ws2812_pio_h
-77362a40cf0c099807ade8b49abd36c3 pico-sdk/src/rp2_common/pico_status_led/ws2812.pio.h
+20b627a88c8e183f75e1ca4bfd38cee5 /home/aylz/2350/generated/ws2812.pio.h
+52d1c4ae0aea7f573f0e901e29547393 CMakeFiles/fastboot_rebooter_ws2812_pio_h
+c7b316f9dc53ac2bc54db45554572126 pico-sdk/src/rp2350/boot_stage2/CMakeFiles/bs2_default_bin
+656e51323e4ec2e566f381cb94dae6bf pico-sdk/src/rp2350/boot_stage2/bs2_default.bin
+aa3eb1718e82ff3cfa4d866bdbb1c7b9 pico-sdk/src/rp2350/boot_stage2/bs2_default_padded_checksummed.S
+5a047313672501ca6cf4a5ed5d90f5fe pico-sdk/src/rp2_common/pico_cyw43_driver/CMakeFiles/cyw43_driver_picow_cyw43_bus_pio_spi_pio_h
+ae2115ca376dad35ce2a678dc3220951 pico-sdk/src/rp2_common/pico_cyw43_driver/cyw43_bus_pio_spi.pio.h
+513ec20c04ed2d70360c49597fb89cc5 pico-sdk/src/rp2_common/pico_status_led/CMakeFiles/pico_status_led_ws2812_pio_h
+90816c0b06d4098409091e55e0e5d68c pico-sdk/src/rp2_common/pico_status_led/ws2812.pio.h

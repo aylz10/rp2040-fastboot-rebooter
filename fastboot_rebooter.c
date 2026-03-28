@@ -65,7 +65,7 @@ void tuh_umount_cb(uint8_t dev_addr)
     }
     else if (cmd_num > 1)
     {
-        put_rgb(255, 0, 0);// Red1	255 0 0	#FF0000
+        put_rgb(0, 255, 0);// Green1	0 255 0	#00FF00 -2350-Red1
     }
 }
 
@@ -205,7 +205,7 @@ void send_fastboot_reboot2(uint8_t dev_addr, uint8_t ep_addr)
         // Print the structure for debugging
         printf("2daddr: %d, ep_addr: %d, result: %d, actual_len: %d, buffer: %s, buflen: %d\n", xfer.daddr, xfer.ep_addr, xfer.result, xfer.actual_len, (char *)xfer.buffer, xfer.buflen);
     }
-    put_rgb(155, 48, 255);// Purple1	155 48 255	#9B30FF
+    put_rgb(0, 0, 255);// Blue1	0 0 255	#0000FF
 }
 
 // Callback when the command is sent
@@ -247,7 +247,7 @@ int main()
     printf("init DONE! Waiting for debug......\n");
     sleep_ms(3000); // Sleep for 3 seconds for UART initialization
     printf("READY!\n");
-    put_rgb(0, 255, 0);// Green1	0 255 0	#00FF00
+    put_rgb(255, 0, 0);// put_rgb(255, 0, 0);// Red1	255 0 0	#FF0000 - 2350 Green1
     printf("Function: %s,cmd_num is %d.\n", __func__, cmd_num);
     // Main loop
     while (1)
@@ -260,3 +260,4 @@ int main()
 
     return 0;
 }
+

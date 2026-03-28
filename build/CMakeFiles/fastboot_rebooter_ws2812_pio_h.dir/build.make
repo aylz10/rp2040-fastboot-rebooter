@@ -53,10 +53,10 @@ RM = /usr/bin/cmake -E rm -f
 EQUALS = =
 
 # The top-level source directory on which CMake was run.
-CMAKE_SOURCE_DIR = /home/aylz/rp2040-fastboot-rebooter
+CMAKE_SOURCE_DIR = /home/aylz/2350
 
 # The top-level build directory on which CMake was run.
-CMAKE_BINARY_DIR = /home/aylz/rp2040-fastboot-rebooter/build
+CMAKE_BINARY_DIR = /home/aylz/2350/build
 
 # Utility rule file for fastboot_rebooter_ws2812_pio_h.
 
@@ -66,14 +66,14 @@ include CMakeFiles/fastboot_rebooter_ws2812_pio_h.dir/compiler_depend.make
 # Include the progress variables for this target.
 include CMakeFiles/fastboot_rebooter_ws2812_pio_h.dir/progress.make
 
-CMakeFiles/fastboot_rebooter_ws2812_pio_h: /home/aylz/rp2040-fastboot-rebooter/generated/ws2812.pio.h
+CMakeFiles/fastboot_rebooter_ws2812_pio_h: /home/aylz/2350/generated/ws2812.pio.h
 
-/home/aylz/rp2040-fastboot-rebooter/generated/ws2812.pio.h: /home/aylz/rp2040-fastboot-rebooter/ws2812.pio
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=/home/aylz/rp2040-fastboot-rebooter/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Generating /home/aylz/rp2040-fastboot-rebooter/generated/ws2812.pio.h"
-	/root/pico-sdk/pico-sdk-tools/pioasm/pioasm.exe -o c-sdk -v 0 /home/aylz/rp2040-fastboot-rebooter/ws2812.pio /home/aylz/rp2040-fastboot-rebooter/generated/ws2812.pio.h
+/home/aylz/2350/generated/ws2812.pio.h: /home/aylz/2350/ws2812.pio
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=/home/aylz/2350/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Generating /home/aylz/2350/generated/ws2812.pio.h"
+	/root/pico-sdk/pico-sdk-tools/pioasm/pioasm.exe -o c-sdk -v 1 /home/aylz/2350/ws2812.pio /home/aylz/2350/generated/ws2812.pio.h
 
 fastboot_rebooter_ws2812_pio_h: CMakeFiles/fastboot_rebooter_ws2812_pio_h
-fastboot_rebooter_ws2812_pio_h: /home/aylz/rp2040-fastboot-rebooter/generated/ws2812.pio.h
+fastboot_rebooter_ws2812_pio_h: /home/aylz/2350/generated/ws2812.pio.h
 fastboot_rebooter_ws2812_pio_h: CMakeFiles/fastboot_rebooter_ws2812_pio_h.dir/build.make
 .PHONY : fastboot_rebooter_ws2812_pio_h
 
@@ -86,6 +86,6 @@ CMakeFiles/fastboot_rebooter_ws2812_pio_h.dir/clean:
 .PHONY : CMakeFiles/fastboot_rebooter_ws2812_pio_h.dir/clean
 
 CMakeFiles/fastboot_rebooter_ws2812_pio_h.dir/depend:
-	cd /home/aylz/rp2040-fastboot-rebooter/build && $(CMAKE_COMMAND) -E cmake_depends "Unix Makefiles" /home/aylz/rp2040-fastboot-rebooter /home/aylz/rp2040-fastboot-rebooter /home/aylz/rp2040-fastboot-rebooter/build /home/aylz/rp2040-fastboot-rebooter/build /home/aylz/rp2040-fastboot-rebooter/build/CMakeFiles/fastboot_rebooter_ws2812_pio_h.dir/DependInfo.cmake "--color=$(COLOR)"
+	cd /home/aylz/2350/build && $(CMAKE_COMMAND) -E cmake_depends "Unix Makefiles" /home/aylz/2350 /home/aylz/2350 /home/aylz/2350/build /home/aylz/2350/build /home/aylz/2350/build/CMakeFiles/fastboot_rebooter_ws2812_pio_h.dir/DependInfo.cmake "--color=$(COLOR)"
 .PHONY : CMakeFiles/fastboot_rebooter_ws2812_pio_h.dir/depend
 

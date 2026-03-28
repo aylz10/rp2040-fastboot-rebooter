@@ -53,10 +53,10 @@ RM = /usr/bin/cmake -E rm -f
 EQUALS = =
 
 # The top-level source directory on which CMake was run.
-CMAKE_SOURCE_DIR = /home/aylz/rp2040-fastboot-rebooter
+CMAKE_SOURCE_DIR = /home/aylz/2350
 
 # The top-level build directory on which CMake was run.
-CMAKE_BINARY_DIR = /home/aylz/rp2040-fastboot-rebooter/build
+CMAKE_BINARY_DIR = /home/aylz/2350/build
 
 # Include any dependencies generated for this target.
 include CMakeFiles/fastboot_rebooter.dir/depend.make
@@ -70,23 +70,23 @@ include CMakeFiles/fastboot_rebooter.dir/progress.make
 include CMakeFiles/fastboot_rebooter.dir/flags.make
 
 CMakeFiles/fastboot_rebooter.dir/fastboot_rebooter.c.o: CMakeFiles/fastboot_rebooter.dir/flags.make
-CMakeFiles/fastboot_rebooter.dir/fastboot_rebooter.c.o: /home/aylz/rp2040-fastboot-rebooter/fastboot_rebooter.c
+CMakeFiles/fastboot_rebooter.dir/fastboot_rebooter.c.o: /home/aylz/2350/fastboot_rebooter.c
 CMakeFiles/fastboot_rebooter.dir/fastboot_rebooter.c.o: CMakeFiles/fastboot_rebooter.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/aylz/rp2040-fastboot-rebooter/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Building C object CMakeFiles/fastboot_rebooter.dir/fastboot_rebooter.c.o"
-	/usr/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/fastboot_rebooter.dir/fastboot_rebooter.c.o -MF CMakeFiles/fastboot_rebooter.dir/fastboot_rebooter.c.o.d -o CMakeFiles/fastboot_rebooter.dir/fastboot_rebooter.c.o -c /home/aylz/rp2040-fastboot-rebooter/fastboot_rebooter.c
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/aylz/2350/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Building C object CMakeFiles/fastboot_rebooter.dir/fastboot_rebooter.c.o"
+	/usr/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/fastboot_rebooter.dir/fastboot_rebooter.c.o -MF CMakeFiles/fastboot_rebooter.dir/fastboot_rebooter.c.o.d -o CMakeFiles/fastboot_rebooter.dir/fastboot_rebooter.c.o -c /home/aylz/2350/fastboot_rebooter.c
 
 CMakeFiles/fastboot_rebooter.dir/fastboot_rebooter.c.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing C source to CMakeFiles/fastboot_rebooter.dir/fastboot_rebooter.c.i"
-	/usr/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -E /home/aylz/rp2040-fastboot-rebooter/fastboot_rebooter.c > CMakeFiles/fastboot_rebooter.dir/fastboot_rebooter.c.i
+	/usr/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -E /home/aylz/2350/fastboot_rebooter.c > CMakeFiles/fastboot_rebooter.dir/fastboot_rebooter.c.i
 
 CMakeFiles/fastboot_rebooter.dir/fastboot_rebooter.c.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling C source to assembly CMakeFiles/fastboot_rebooter.dir/fastboot_rebooter.c.s"
-	/usr/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S /home/aylz/rp2040-fastboot-rebooter/fastboot_rebooter.c -o CMakeFiles/fastboot_rebooter.dir/fastboot_rebooter.c.s
+	/usr/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S /home/aylz/2350/fastboot_rebooter.c -o CMakeFiles/fastboot_rebooter.dir/fastboot_rebooter.c.s
 
 CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_stdlib/stdlib.c.o: CMakeFiles/fastboot_rebooter.dir/flags.make
 CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_stdlib/stdlib.c.o: /root/pico-sdk/src/rp2_common/pico_stdlib/stdlib.c
 CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_stdlib/stdlib.c.o: CMakeFiles/fastboot_rebooter.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/aylz/rp2040-fastboot-rebooter/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_2) "Building C object CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_stdlib/stdlib.c.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/aylz/2350/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_2) "Building C object CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_stdlib/stdlib.c.o"
 	/usr/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_stdlib/stdlib.c.o -MF CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_stdlib/stdlib.c.o.d -o CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_stdlib/stdlib.c.o -c /root/pico-sdk/src/rp2_common/pico_stdlib/stdlib.c
 
 CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_stdlib/stdlib.c.i: cmake_force
@@ -100,7 +100,7 @@ CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_stdlib/stdlib
 CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/hardware_gpio/gpio.c.o: CMakeFiles/fastboot_rebooter.dir/flags.make
 CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/hardware_gpio/gpio.c.o: /root/pico-sdk/src/rp2_common/hardware_gpio/gpio.c
 CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/hardware_gpio/gpio.c.o: CMakeFiles/fastboot_rebooter.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/aylz/rp2040-fastboot-rebooter/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_3) "Building C object CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/hardware_gpio/gpio.c.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/aylz/2350/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_3) "Building C object CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/hardware_gpio/gpio.c.o"
 	/usr/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/hardware_gpio/gpio.c.o -MF CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/hardware_gpio/gpio.c.o.d -o CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/hardware_gpio/gpio.c.o -c /root/pico-sdk/src/rp2_common/hardware_gpio/gpio.c
 
 CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/hardware_gpio/gpio.c.i: cmake_force
@@ -111,24 +111,24 @@ CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/hardware_gpio/gpio
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling C source to assembly CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/hardware_gpio/gpio.c.s"
 	/usr/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S /root/pico-sdk/src/rp2_common/hardware_gpio/gpio.c -o CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/hardware_gpio/gpio.c.s
 
-CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2040/pico_platform/platform.c.o: CMakeFiles/fastboot_rebooter.dir/flags.make
-CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2040/pico_platform/platform.c.o: /root/pico-sdk/src/rp2040/pico_platform/platform.c
-CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2040/pico_platform/platform.c.o: CMakeFiles/fastboot_rebooter.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/aylz/rp2040-fastboot-rebooter/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_4) "Building C object CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2040/pico_platform/platform.c.o"
-	/usr/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2040/pico_platform/platform.c.o -MF CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2040/pico_platform/platform.c.o.d -o CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2040/pico_platform/platform.c.o -c /root/pico-sdk/src/rp2040/pico_platform/platform.c
+CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2350/pico_platform/platform.c.o: CMakeFiles/fastboot_rebooter.dir/flags.make
+CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2350/pico_platform/platform.c.o: /root/pico-sdk/src/rp2350/pico_platform/platform.c
+CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2350/pico_platform/platform.c.o: CMakeFiles/fastboot_rebooter.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/aylz/2350/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_4) "Building C object CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2350/pico_platform/platform.c.o"
+	/usr/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2350/pico_platform/platform.c.o -MF CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2350/pico_platform/platform.c.o.d -o CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2350/pico_platform/platform.c.o -c /root/pico-sdk/src/rp2350/pico_platform/platform.c
 
-CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2040/pico_platform/platform.c.i: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing C source to CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2040/pico_platform/platform.c.i"
-	/usr/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -E /root/pico-sdk/src/rp2040/pico_platform/platform.c > CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2040/pico_platform/platform.c.i
+CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2350/pico_platform/platform.c.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing C source to CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2350/pico_platform/platform.c.i"
+	/usr/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -E /root/pico-sdk/src/rp2350/pico_platform/platform.c > CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2350/pico_platform/platform.c.i
 
-CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2040/pico_platform/platform.c.s: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling C source to assembly CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2040/pico_platform/platform.c.s"
-	/usr/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S /root/pico-sdk/src/rp2040/pico_platform/platform.c -o CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2040/pico_platform/platform.c.s
+CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2350/pico_platform/platform.c.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling C source to assembly CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2350/pico_platform/platform.c.s"
+	/usr/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S /root/pico-sdk/src/rp2350/pico_platform/platform.c -o CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2350/pico_platform/platform.c.s
 
 CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_platform_common/common.c.o: CMakeFiles/fastboot_rebooter.dir/flags.make
 CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_platform_common/common.c.o: /root/pico-sdk/src/rp2_common/pico_platform_common/common.c
 CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_platform_common/common.c.o: CMakeFiles/fastboot_rebooter.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/aylz/rp2040-fastboot-rebooter/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_5) "Building C object CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_platform_common/common.c.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/aylz/2350/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_5) "Building C object CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_platform_common/common.c.o"
 	/usr/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_platform_common/common.c.o -MF CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_platform_common/common.c.o.d -o CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_platform_common/common.c.o -c /root/pico-sdk/src/rp2_common/pico_platform_common/common.c
 
 CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_platform_common/common.c.i: cmake_force
@@ -142,7 +142,7 @@ CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_platform_comm
 CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_platform_panic/panic.c.o: CMakeFiles/fastboot_rebooter.dir/flags.make
 CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_platform_panic/panic.c.o: /root/pico-sdk/src/rp2_common/pico_platform_panic/panic.c
 CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_platform_panic/panic.c.o: CMakeFiles/fastboot_rebooter.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/aylz/rp2040-fastboot-rebooter/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_6) "Building C object CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_platform_panic/panic.c.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/aylz/2350/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_6) "Building C object CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_platform_panic/panic.c.o"
 	/usr/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_platform_panic/panic.c.o -MF CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_platform_panic/panic.c.o.d -o CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_platform_panic/panic.c.o -c /root/pico-sdk/src/rp2_common/pico_platform_panic/panic.c
 
 CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_platform_panic/panic.c.i: cmake_force
@@ -156,7 +156,7 @@ CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_platform_pani
 CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/common/hardware_claim/claim.c.o: CMakeFiles/fastboot_rebooter.dir/flags.make
 CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/common/hardware_claim/claim.c.o: /root/pico-sdk/src/common/hardware_claim/claim.c
 CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/common/hardware_claim/claim.c.o: CMakeFiles/fastboot_rebooter.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/aylz/rp2040-fastboot-rebooter/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_7) "Building C object CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/common/hardware_claim/claim.c.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/aylz/2350/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_7) "Building C object CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/common/hardware_claim/claim.c.o"
 	/usr/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/common/hardware_claim/claim.c.o -MF CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/common/hardware_claim/claim.c.o.d -o CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/common/hardware_claim/claim.c.o -c /root/pico-sdk/src/common/hardware_claim/claim.c
 
 CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/common/hardware_claim/claim.c.i: cmake_force
@@ -170,7 +170,7 @@ CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/common/hardware_claim/claim.c
 CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/hardware_sync/sync.c.o: CMakeFiles/fastboot_rebooter.dir/flags.make
 CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/hardware_sync/sync.c.o: /root/pico-sdk/src/rp2_common/hardware_sync/sync.c
 CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/hardware_sync/sync.c.o: CMakeFiles/fastboot_rebooter.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/aylz/rp2040-fastboot-rebooter/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_8) "Building C object CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/hardware_sync/sync.c.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/aylz/2350/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_8) "Building C object CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/hardware_sync/sync.c.o"
 	/usr/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/hardware_sync/sync.c.o -MF CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/hardware_sync/sync.c.o.d -o CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/hardware_sync/sync.c.o -c /root/pico-sdk/src/rp2_common/hardware_sync/sync.c
 
 CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/hardware_sync/sync.c.i: cmake_force
@@ -184,7 +184,7 @@ CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/hardware_sync/sync
 CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/hardware_sync_spin_lock/sync_spin_lock.c.o: CMakeFiles/fastboot_rebooter.dir/flags.make
 CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/hardware_sync_spin_lock/sync_spin_lock.c.o: /root/pico-sdk/src/rp2_common/hardware_sync_spin_lock/sync_spin_lock.c
 CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/hardware_sync_spin_lock/sync_spin_lock.c.o: CMakeFiles/fastboot_rebooter.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/aylz/rp2040-fastboot-rebooter/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_9) "Building C object CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/hardware_sync_spin_lock/sync_spin_lock.c.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/aylz/2350/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_9) "Building C object CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/hardware_sync_spin_lock/sync_spin_lock.c.o"
 	/usr/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/hardware_sync_spin_lock/sync_spin_lock.c.o -MF CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/hardware_sync_spin_lock/sync_spin_lock.c.o.d -o CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/hardware_sync_spin_lock/sync_spin_lock.c.o -c /root/pico-sdk/src/rp2_common/hardware_sync_spin_lock/sync_spin_lock.c
 
 CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/hardware_sync_spin_lock/sync_spin_lock.c.i: cmake_force
@@ -198,7 +198,7 @@ CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/hardware_sync_spin
 CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/hardware_irq/irq.c.o: CMakeFiles/fastboot_rebooter.dir/flags.make
 CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/hardware_irq/irq.c.o: /root/pico-sdk/src/rp2_common/hardware_irq/irq.c
 CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/hardware_irq/irq.c.o: CMakeFiles/fastboot_rebooter.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/aylz/rp2040-fastboot-rebooter/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_10) "Building C object CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/hardware_irq/irq.c.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/aylz/2350/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_10) "Building C object CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/hardware_irq/irq.c.o"
 	/usr/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/hardware_irq/irq.c.o -MF CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/hardware_irq/irq.c.o.d -o CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/hardware_irq/irq.c.o -c /root/pico-sdk/src/rp2_common/hardware_irq/irq.c
 
 CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/hardware_irq/irq.c.i: cmake_force
@@ -211,7 +211,7 @@ CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/hardware_irq/irq.c
 
 CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/hardware_irq/irq_handler_chain.S.o: CMakeFiles/fastboot_rebooter.dir/flags.make
 CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/hardware_irq/irq_handler_chain.S.o: /root/pico-sdk/src/rp2_common/hardware_irq/irq_handler_chain.S
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/aylz/rp2040-fastboot-rebooter/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_11) "Building ASM object CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/hardware_irq/irq_handler_chain.S.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/aylz/2350/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_11) "Building ASM object CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/hardware_irq/irq_handler_chain.S.o"
 	/usr/bin/arm-none-eabi-gcc $(ASM_DEFINES) $(ASM_INCLUDES) $(ASM_FLAGS) -o CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/hardware_irq/irq_handler_chain.S.o   -c /root/pico-sdk/src/rp2_common/hardware_irq/irq_handler_chain.S
 
 CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/hardware_irq/irq_handler_chain.S.i: cmake_force
@@ -225,7 +225,7 @@ CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/hardware_irq/irq_h
 CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/common/pico_sync/sem.c.o: CMakeFiles/fastboot_rebooter.dir/flags.make
 CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/common/pico_sync/sem.c.o: /root/pico-sdk/src/common/pico_sync/sem.c
 CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/common/pico_sync/sem.c.o: CMakeFiles/fastboot_rebooter.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/aylz/rp2040-fastboot-rebooter/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_12) "Building C object CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/common/pico_sync/sem.c.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/aylz/2350/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_12) "Building C object CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/common/pico_sync/sem.c.o"
 	/usr/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/common/pico_sync/sem.c.o -MF CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/common/pico_sync/sem.c.o.d -o CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/common/pico_sync/sem.c.o -c /root/pico-sdk/src/common/pico_sync/sem.c
 
 CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/common/pico_sync/sem.c.i: cmake_force
@@ -239,7 +239,7 @@ CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/common/pico_sync/sem.c.s: cma
 CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/common/pico_sync/lock_core.c.o: CMakeFiles/fastboot_rebooter.dir/flags.make
 CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/common/pico_sync/lock_core.c.o: /root/pico-sdk/src/common/pico_sync/lock_core.c
 CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/common/pico_sync/lock_core.c.o: CMakeFiles/fastboot_rebooter.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/aylz/rp2040-fastboot-rebooter/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_13) "Building C object CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/common/pico_sync/lock_core.c.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/aylz/2350/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_13) "Building C object CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/common/pico_sync/lock_core.c.o"
 	/usr/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/common/pico_sync/lock_core.c.o -MF CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/common/pico_sync/lock_core.c.o.d -o CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/common/pico_sync/lock_core.c.o -c /root/pico-sdk/src/common/pico_sync/lock_core.c
 
 CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/common/pico_sync/lock_core.c.i: cmake_force
@@ -253,7 +253,7 @@ CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/common/pico_sync/lock_core.c.
 CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/common/pico_sync/mutex.c.o: CMakeFiles/fastboot_rebooter.dir/flags.make
 CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/common/pico_sync/mutex.c.o: /root/pico-sdk/src/common/pico_sync/mutex.c
 CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/common/pico_sync/mutex.c.o: CMakeFiles/fastboot_rebooter.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/aylz/rp2040-fastboot-rebooter/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_14) "Building C object CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/common/pico_sync/mutex.c.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/aylz/2350/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_14) "Building C object CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/common/pico_sync/mutex.c.o"
 	/usr/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/common/pico_sync/mutex.c.o -MF CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/common/pico_sync/mutex.c.o.d -o CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/common/pico_sync/mutex.c.o -c /root/pico-sdk/src/common/pico_sync/mutex.c
 
 CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/common/pico_sync/mutex.c.i: cmake_force
@@ -267,7 +267,7 @@ CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/common/pico_sync/mutex.c.s: c
 CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/common/pico_sync/critical_section.c.o: CMakeFiles/fastboot_rebooter.dir/flags.make
 CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/common/pico_sync/critical_section.c.o: /root/pico-sdk/src/common/pico_sync/critical_section.c
 CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/common/pico_sync/critical_section.c.o: CMakeFiles/fastboot_rebooter.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/aylz/rp2040-fastboot-rebooter/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_15) "Building C object CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/common/pico_sync/critical_section.c.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/aylz/2350/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_15) "Building C object CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/common/pico_sync/critical_section.c.o"
 	/usr/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/common/pico_sync/critical_section.c.o -MF CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/common/pico_sync/critical_section.c.o.d -o CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/common/pico_sync/critical_section.c.o -c /root/pico-sdk/src/common/pico_sync/critical_section.c
 
 CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/common/pico_sync/critical_section.c.i: cmake_force
@@ -281,7 +281,7 @@ CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/common/pico_sync/critical_sec
 CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/common/pico_time/time.c.o: CMakeFiles/fastboot_rebooter.dir/flags.make
 CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/common/pico_time/time.c.o: /root/pico-sdk/src/common/pico_time/time.c
 CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/common/pico_time/time.c.o: CMakeFiles/fastboot_rebooter.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/aylz/rp2040-fastboot-rebooter/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_16) "Building C object CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/common/pico_time/time.c.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/aylz/2350/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_16) "Building C object CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/common/pico_time/time.c.o"
 	/usr/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/common/pico_time/time.c.o -MF CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/common/pico_time/time.c.o.d -o CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/common/pico_time/time.c.o -c /root/pico-sdk/src/common/pico_time/time.c
 
 CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/common/pico_time/time.c.i: cmake_force
@@ -295,7 +295,7 @@ CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/common/pico_time/time.c.s: cm
 CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/common/pico_time/timeout_helper.c.o: CMakeFiles/fastboot_rebooter.dir/flags.make
 CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/common/pico_time/timeout_helper.c.o: /root/pico-sdk/src/common/pico_time/timeout_helper.c
 CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/common/pico_time/timeout_helper.c.o: CMakeFiles/fastboot_rebooter.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/aylz/rp2040-fastboot-rebooter/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_17) "Building C object CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/common/pico_time/timeout_helper.c.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/aylz/2350/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_17) "Building C object CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/common/pico_time/timeout_helper.c.o"
 	/usr/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/common/pico_time/timeout_helper.c.o -MF CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/common/pico_time/timeout_helper.c.o.d -o CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/common/pico_time/timeout_helper.c.o -c /root/pico-sdk/src/common/pico_time/timeout_helper.c
 
 CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/common/pico_time/timeout_helper.c.i: cmake_force
@@ -309,7 +309,7 @@ CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/common/pico_time/timeout_help
 CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/hardware_timer/timer.c.o: CMakeFiles/fastboot_rebooter.dir/flags.make
 CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/hardware_timer/timer.c.o: /root/pico-sdk/src/rp2_common/hardware_timer/timer.c
 CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/hardware_timer/timer.c.o: CMakeFiles/fastboot_rebooter.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/aylz/rp2040-fastboot-rebooter/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_18) "Building C object CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/hardware_timer/timer.c.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/aylz/2350/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_18) "Building C object CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/hardware_timer/timer.c.o"
 	/usr/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/hardware_timer/timer.c.o -MF CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/hardware_timer/timer.c.o.d -o CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/hardware_timer/timer.c.o -c /root/pico-sdk/src/rp2_common/hardware_timer/timer.c
 
 CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/hardware_timer/timer.c.i: cmake_force
@@ -323,7 +323,7 @@ CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/hardware_timer/tim
 CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/common/pico_util/datetime.c.o: CMakeFiles/fastboot_rebooter.dir/flags.make
 CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/common/pico_util/datetime.c.o: /root/pico-sdk/src/common/pico_util/datetime.c
 CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/common/pico_util/datetime.c.o: CMakeFiles/fastboot_rebooter.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/aylz/rp2040-fastboot-rebooter/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_19) "Building C object CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/common/pico_util/datetime.c.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/aylz/2350/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_19) "Building C object CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/common/pico_util/datetime.c.o"
 	/usr/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/common/pico_util/datetime.c.o -MF CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/common/pico_util/datetime.c.o.d -o CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/common/pico_util/datetime.c.o -c /root/pico-sdk/src/common/pico_util/datetime.c
 
 CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/common/pico_util/datetime.c.i: cmake_force
@@ -337,7 +337,7 @@ CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/common/pico_util/datetime.c.s
 CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/common/pico_util/pheap.c.o: CMakeFiles/fastboot_rebooter.dir/flags.make
 CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/common/pico_util/pheap.c.o: /root/pico-sdk/src/common/pico_util/pheap.c
 CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/common/pico_util/pheap.c.o: CMakeFiles/fastboot_rebooter.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/aylz/rp2040-fastboot-rebooter/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_20) "Building C object CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/common/pico_util/pheap.c.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/aylz/2350/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_20) "Building C object CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/common/pico_util/pheap.c.o"
 	/usr/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/common/pico_util/pheap.c.o -MF CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/common/pico_util/pheap.c.o.d -o CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/common/pico_util/pheap.c.o -c /root/pico-sdk/src/common/pico_util/pheap.c
 
 CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/common/pico_util/pheap.c.i: cmake_force
@@ -351,7 +351,7 @@ CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/common/pico_util/pheap.c.s: c
 CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/common/pico_util/queue.c.o: CMakeFiles/fastboot_rebooter.dir/flags.make
 CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/common/pico_util/queue.c.o: /root/pico-sdk/src/common/pico_util/queue.c
 CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/common/pico_util/queue.c.o: CMakeFiles/fastboot_rebooter.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/aylz/rp2040-fastboot-rebooter/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_21) "Building C object CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/common/pico_util/queue.c.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/aylz/2350/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_21) "Building C object CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/common/pico_util/queue.c.o"
 	/usr/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/common/pico_util/queue.c.o -MF CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/common/pico_util/queue.c.o.d -o CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/common/pico_util/queue.c.o -c /root/pico-sdk/src/common/pico_util/queue.c
 
 CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/common/pico_util/queue.c.i: cmake_force
@@ -365,7 +365,7 @@ CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/common/pico_util/queue.c.s: c
 CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/hardware_uart/uart.c.o: CMakeFiles/fastboot_rebooter.dir/flags.make
 CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/hardware_uart/uart.c.o: /root/pico-sdk/src/rp2_common/hardware_uart/uart.c
 CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/hardware_uart/uart.c.o: CMakeFiles/fastboot_rebooter.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/aylz/rp2040-fastboot-rebooter/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_22) "Building C object CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/hardware_uart/uart.c.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/aylz/2350/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_22) "Building C object CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/hardware_uart/uart.c.o"
 	/usr/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/hardware_uart/uart.c.o -MF CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/hardware_uart/uart.c.o.d -o CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/hardware_uart/uart.c.o -c /root/pico-sdk/src/rp2_common/hardware_uart/uart.c
 
 CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/hardware_uart/uart.c.i: cmake_force
@@ -379,7 +379,7 @@ CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/hardware_uart/uart
 CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/hardware_clocks/clocks.c.o: CMakeFiles/fastboot_rebooter.dir/flags.make
 CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/hardware_clocks/clocks.c.o: /root/pico-sdk/src/rp2_common/hardware_clocks/clocks.c
 CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/hardware_clocks/clocks.c.o: CMakeFiles/fastboot_rebooter.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/aylz/rp2040-fastboot-rebooter/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_23) "Building C object CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/hardware_clocks/clocks.c.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/aylz/2350/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_23) "Building C object CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/hardware_clocks/clocks.c.o"
 	/usr/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/hardware_clocks/clocks.c.o -MF CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/hardware_clocks/clocks.c.o.d -o CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/hardware_clocks/clocks.c.o -c /root/pico-sdk/src/rp2_common/hardware_clocks/clocks.c
 
 CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/hardware_clocks/clocks.c.i: cmake_force
@@ -393,7 +393,7 @@ CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/hardware_clocks/cl
 CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/hardware_pll/pll.c.o: CMakeFiles/fastboot_rebooter.dir/flags.make
 CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/hardware_pll/pll.c.o: /root/pico-sdk/src/rp2_common/hardware_pll/pll.c
 CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/hardware_pll/pll.c.o: CMakeFiles/fastboot_rebooter.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/aylz/rp2040-fastboot-rebooter/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_24) "Building C object CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/hardware_pll/pll.c.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/aylz/2350/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_24) "Building C object CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/hardware_pll/pll.c.o"
 	/usr/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/hardware_pll/pll.c.o -MF CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/hardware_pll/pll.c.o.d -o CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/hardware_pll/pll.c.o -c /root/pico-sdk/src/rp2_common/hardware_pll/pll.c
 
 CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/hardware_pll/pll.c.i: cmake_force
@@ -407,7 +407,7 @@ CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/hardware_pll/pll.c
 CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/hardware_vreg/vreg.c.o: CMakeFiles/fastboot_rebooter.dir/flags.make
 CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/hardware_vreg/vreg.c.o: /root/pico-sdk/src/rp2_common/hardware_vreg/vreg.c
 CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/hardware_vreg/vreg.c.o: CMakeFiles/fastboot_rebooter.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/aylz/rp2040-fastboot-rebooter/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_25) "Building C object CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/hardware_vreg/vreg.c.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/aylz/2350/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_25) "Building C object CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/hardware_vreg/vreg.c.o"
 	/usr/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/hardware_vreg/vreg.c.o -MF CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/hardware_vreg/vreg.c.o.d -o CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/hardware_vreg/vreg.c.o -c /root/pico-sdk/src/rp2_common/hardware_vreg/vreg.c
 
 CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/hardware_vreg/vreg.c.i: cmake_force
@@ -421,7 +421,7 @@ CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/hardware_vreg/vreg
 CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/hardware_watchdog/watchdog.c.o: CMakeFiles/fastboot_rebooter.dir/flags.make
 CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/hardware_watchdog/watchdog.c.o: /root/pico-sdk/src/rp2_common/hardware_watchdog/watchdog.c
 CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/hardware_watchdog/watchdog.c.o: CMakeFiles/fastboot_rebooter.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/aylz/rp2040-fastboot-rebooter/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_26) "Building C object CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/hardware_watchdog/watchdog.c.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/aylz/2350/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_26) "Building C object CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/hardware_watchdog/watchdog.c.o"
 	/usr/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/hardware_watchdog/watchdog.c.o -MF CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/hardware_watchdog/watchdog.c.o.d -o CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/hardware_watchdog/watchdog.c.o -c /root/pico-sdk/src/rp2_common/hardware_watchdog/watchdog.c
 
 CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/hardware_watchdog/watchdog.c.i: cmake_force
@@ -435,7 +435,7 @@ CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/hardware_watchdog/
 CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/hardware_ticks/ticks.c.o: CMakeFiles/fastboot_rebooter.dir/flags.make
 CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/hardware_ticks/ticks.c.o: /root/pico-sdk/src/rp2_common/hardware_ticks/ticks.c
 CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/hardware_ticks/ticks.c.o: CMakeFiles/fastboot_rebooter.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/aylz/rp2040-fastboot-rebooter/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_27) "Building C object CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/hardware_ticks/ticks.c.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/aylz/2350/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_27) "Building C object CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/hardware_ticks/ticks.c.o"
 	/usr/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/hardware_ticks/ticks.c.o -MF CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/hardware_ticks/ticks.c.o.d -o CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/hardware_ticks/ticks.c.o -c /root/pico-sdk/src/rp2_common/hardware_ticks/ticks.c
 
 CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/hardware_ticks/ticks.c.i: cmake_force
@@ -449,7 +449,7 @@ CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/hardware_ticks/tic
 CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_bootrom/bootrom.c.o: CMakeFiles/fastboot_rebooter.dir/flags.make
 CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_bootrom/bootrom.c.o: /root/pico-sdk/src/rp2_common/pico_bootrom/bootrom.c
 CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_bootrom/bootrom.c.o: CMakeFiles/fastboot_rebooter.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/aylz/rp2040-fastboot-rebooter/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_28) "Building C object CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_bootrom/bootrom.c.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/aylz/2350/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_28) "Building C object CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_bootrom/bootrom.c.o"
 	/usr/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_bootrom/bootrom.c.o -MF CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_bootrom/bootrom.c.o.d -o CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_bootrom/bootrom.c.o -c /root/pico-sdk/src/rp2_common/pico_bootrom/bootrom.c
 
 CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_bootrom/bootrom.c.i: cmake_force
@@ -463,7 +463,7 @@ CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_bootrom/bootr
 CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_bootrom/bootrom_lock.c.o: CMakeFiles/fastboot_rebooter.dir/flags.make
 CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_bootrom/bootrom_lock.c.o: /root/pico-sdk/src/rp2_common/pico_bootrom/bootrom_lock.c
 CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_bootrom/bootrom_lock.c.o: CMakeFiles/fastboot_rebooter.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/aylz/rp2040-fastboot-rebooter/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_29) "Building C object CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_bootrom/bootrom_lock.c.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/aylz/2350/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_29) "Building C object CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_bootrom/bootrom_lock.c.o"
 	/usr/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_bootrom/bootrom_lock.c.o -MF CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_bootrom/bootrom_lock.c.o.d -o CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_bootrom/bootrom_lock.c.o -c /root/pico-sdk/src/rp2_common/pico_bootrom/bootrom_lock.c
 
 CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_bootrom/bootrom_lock.c.i: cmake_force
@@ -477,7 +477,7 @@ CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_bootrom/bootr
 CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/hardware_boot_lock/boot_lock.c.o: CMakeFiles/fastboot_rebooter.dir/flags.make
 CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/hardware_boot_lock/boot_lock.c.o: /root/pico-sdk/src/rp2_common/hardware_boot_lock/boot_lock.c
 CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/hardware_boot_lock/boot_lock.c.o: CMakeFiles/fastboot_rebooter.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/aylz/rp2040-fastboot-rebooter/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_30) "Building C object CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/hardware_boot_lock/boot_lock.c.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/aylz/2350/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_30) "Building C object CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/hardware_boot_lock/boot_lock.c.o"
 	/usr/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/hardware_boot_lock/boot_lock.c.o -MF CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/hardware_boot_lock/boot_lock.c.o.d -o CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/hardware_boot_lock/boot_lock.c.o -c /root/pico-sdk/src/rp2_common/hardware_boot_lock/boot_lock.c
 
 CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/hardware_boot_lock/boot_lock.c.i: cmake_force
@@ -491,7 +491,7 @@ CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/hardware_boot_lock
 CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_flash/flash.c.o: CMakeFiles/fastboot_rebooter.dir/flags.make
 CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_flash/flash.c.o: /root/pico-sdk/src/rp2_common/pico_flash/flash.c
 CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_flash/flash.c.o: CMakeFiles/fastboot_rebooter.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/aylz/rp2040-fastboot-rebooter/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_31) "Building C object CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_flash/flash.c.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/aylz/2350/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_31) "Building C object CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_flash/flash.c.o"
 	/usr/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_flash/flash.c.o -MF CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_flash/flash.c.o.d -o CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_flash/flash.c.o -c /root/pico-sdk/src/rp2_common/pico_flash/flash.c
 
 CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_flash/flash.c.i: cmake_force
@@ -505,7 +505,7 @@ CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_flash/flash.c
 CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/hardware_xosc/xosc.c.o: CMakeFiles/fastboot_rebooter.dir/flags.make
 CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/hardware_xosc/xosc.c.o: /root/pico-sdk/src/rp2_common/hardware_xosc/xosc.c
 CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/hardware_xosc/xosc.c.o: CMakeFiles/fastboot_rebooter.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/aylz/rp2040-fastboot-rebooter/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_32) "Building C object CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/hardware_xosc/xosc.c.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/aylz/2350/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_32) "Building C object CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/hardware_xosc/xosc.c.o"
 	/usr/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/hardware_xosc/xosc.c.o -MF CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/hardware_xosc/xosc.c.o.d -o CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/hardware_xosc/xosc.c.o -c /root/pico-sdk/src/rp2_common/hardware_xosc/xosc.c
 
 CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/hardware_xosc/xosc.c.i: cmake_force
@@ -516,23 +516,24 @@ CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/hardware_xosc/xosc
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling C source to assembly CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/hardware_xosc/xosc.c.s"
 	/usr/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S /root/pico-sdk/src/rp2_common/hardware_xosc/xosc.c -o CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/hardware_xosc/xosc.c.s
 
-CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/hardware_divider/divider.S.o: CMakeFiles/fastboot_rebooter.dir/flags.make
-CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/hardware_divider/divider.S.o: /root/pico-sdk/src/rp2_common/hardware_divider/divider.S
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/aylz/rp2040-fastboot-rebooter/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_33) "Building ASM object CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/hardware_divider/divider.S.o"
-	/usr/bin/arm-none-eabi-gcc $(ASM_DEFINES) $(ASM_INCLUDES) $(ASM_FLAGS) -o CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/hardware_divider/divider.S.o   -c /root/pico-sdk/src/rp2_common/hardware_divider/divider.S
+CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/hardware_divider/divider.c.o: CMakeFiles/fastboot_rebooter.dir/flags.make
+CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/hardware_divider/divider.c.o: /root/pico-sdk/src/rp2_common/hardware_divider/divider.c
+CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/hardware_divider/divider.c.o: CMakeFiles/fastboot_rebooter.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/aylz/2350/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_33) "Building C object CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/hardware_divider/divider.c.o"
+	/usr/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/hardware_divider/divider.c.o -MF CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/hardware_divider/divider.c.o.d -o CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/hardware_divider/divider.c.o -c /root/pico-sdk/src/rp2_common/hardware_divider/divider.c
 
-CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/hardware_divider/divider.S.i: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing ASM source to CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/hardware_divider/divider.S.i"
-	/usr/bin/arm-none-eabi-gcc $(ASM_DEFINES) $(ASM_INCLUDES) $(ASM_FLAGS) -E /root/pico-sdk/src/rp2_common/hardware_divider/divider.S > CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/hardware_divider/divider.S.i
+CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/hardware_divider/divider.c.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing C source to CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/hardware_divider/divider.c.i"
+	/usr/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -E /root/pico-sdk/src/rp2_common/hardware_divider/divider.c > CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/hardware_divider/divider.c.i
 
-CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/hardware_divider/divider.S.s: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling ASM source to assembly CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/hardware_divider/divider.S.s"
-	/usr/bin/arm-none-eabi-gcc $(ASM_DEFINES) $(ASM_INCLUDES) $(ASM_FLAGS) -S /root/pico-sdk/src/rp2_common/hardware_divider/divider.S -o CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/hardware_divider/divider.S.s
+CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/hardware_divider/divider.c.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling C source to assembly CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/hardware_divider/divider.c.s"
+	/usr/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S /root/pico-sdk/src/rp2_common/hardware_divider/divider.c -o CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/hardware_divider/divider.c.s
 
 CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_runtime/runtime.c.o: CMakeFiles/fastboot_rebooter.dir/flags.make
 CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_runtime/runtime.c.o: /root/pico-sdk/src/rp2_common/pico_runtime/runtime.c
 CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_runtime/runtime.c.o: CMakeFiles/fastboot_rebooter.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/aylz/rp2040-fastboot-rebooter/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_34) "Building C object CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_runtime/runtime.c.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/aylz/2350/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_34) "Building C object CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_runtime/runtime.c.o"
 	/usr/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_runtime/runtime.c.o -MF CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_runtime/runtime.c.o.d -o CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_runtime/runtime.c.o -c /root/pico-sdk/src/rp2_common/pico_runtime/runtime.c
 
 CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_runtime/runtime.c.i: cmake_force
@@ -546,7 +547,7 @@ CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_runtime/runti
 CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_runtime_init/runtime_init.c.o: CMakeFiles/fastboot_rebooter.dir/flags.make
 CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_runtime_init/runtime_init.c.o: /root/pico-sdk/src/rp2_common/pico_runtime_init/runtime_init.c
 CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_runtime_init/runtime_init.c.o: CMakeFiles/fastboot_rebooter.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/aylz/rp2040-fastboot-rebooter/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_35) "Building C object CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_runtime_init/runtime_init.c.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/aylz/2350/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_35) "Building C object CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_runtime_init/runtime_init.c.o"
 	/usr/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_runtime_init/runtime_init.c.o -MF CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_runtime_init/runtime_init.c.o.d -o CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_runtime_init/runtime_init.c.o -c /root/pico-sdk/src/rp2_common/pico_runtime_init/runtime_init.c
 
 CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_runtime_init/runtime_init.c.i: cmake_force
@@ -560,7 +561,7 @@ CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_runtime_init/
 CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_runtime_init/runtime_init_clocks.c.o: CMakeFiles/fastboot_rebooter.dir/flags.make
 CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_runtime_init/runtime_init_clocks.c.o: /root/pico-sdk/src/rp2_common/pico_runtime_init/runtime_init_clocks.c
 CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_runtime_init/runtime_init_clocks.c.o: CMakeFiles/fastboot_rebooter.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/aylz/rp2040-fastboot-rebooter/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_36) "Building C object CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_runtime_init/runtime_init_clocks.c.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/aylz/2350/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_36) "Building C object CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_runtime_init/runtime_init_clocks.c.o"
 	/usr/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_runtime_init/runtime_init_clocks.c.o -MF CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_runtime_init/runtime_init_clocks.c.o.d -o CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_runtime_init/runtime_init_clocks.c.o -c /root/pico-sdk/src/rp2_common/pico_runtime_init/runtime_init_clocks.c
 
 CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_runtime_init/runtime_init_clocks.c.i: cmake_force
@@ -574,7 +575,7 @@ CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_runtime_init/
 CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_runtime_init/runtime_init_stack_guard.c.o: CMakeFiles/fastboot_rebooter.dir/flags.make
 CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_runtime_init/runtime_init_stack_guard.c.o: /root/pico-sdk/src/rp2_common/pico_runtime_init/runtime_init_stack_guard.c
 CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_runtime_init/runtime_init_stack_guard.c.o: CMakeFiles/fastboot_rebooter.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/aylz/rp2040-fastboot-rebooter/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_37) "Building C object CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_runtime_init/runtime_init_stack_guard.c.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/aylz/2350/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_37) "Building C object CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_runtime_init/runtime_init_stack_guard.c.o"
 	/usr/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_runtime_init/runtime_init_stack_guard.c.o -MF CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_runtime_init/runtime_init_stack_guard.c.o.d -o CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_runtime_init/runtime_init_stack_guard.c.o -c /root/pico-sdk/src/rp2_common/pico_runtime_init/runtime_init_stack_guard.c
 
 CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_runtime_init/runtime_init_stack_guard.c.i: cmake_force
@@ -587,7 +588,7 @@ CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_runtime_init/
 
 CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_bit_ops/bit_ops_aeabi.S.o: CMakeFiles/fastboot_rebooter.dir/flags.make
 CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_bit_ops/bit_ops_aeabi.S.o: /root/pico-sdk/src/rp2_common/pico_bit_ops/bit_ops_aeabi.S
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/aylz/rp2040-fastboot-rebooter/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_38) "Building ASM object CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_bit_ops/bit_ops_aeabi.S.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/aylz/2350/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_38) "Building ASM object CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_bit_ops/bit_ops_aeabi.S.o"
 	/usr/bin/arm-none-eabi-gcc $(ASM_DEFINES) $(ASM_INCLUDES) $(ASM_FLAGS) -o CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_bit_ops/bit_ops_aeabi.S.o   -c /root/pico-sdk/src/rp2_common/pico_bit_ops/bit_ops_aeabi.S
 
 CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_bit_ops/bit_ops_aeabi.S.i: cmake_force
@@ -598,50 +599,24 @@ CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_bit_ops/bit_o
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling ASM source to assembly CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_bit_ops/bit_ops_aeabi.S.s"
 	/usr/bin/arm-none-eabi-gcc $(ASM_DEFINES) $(ASM_INCLUDES) $(ASM_FLAGS) -S /root/pico-sdk/src/rp2_common/pico_bit_ops/bit_ops_aeabi.S -o CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_bit_ops/bit_ops_aeabi.S.s
 
-CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_divider/divider_hardware.S.o: CMakeFiles/fastboot_rebooter.dir/flags.make
-CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_divider/divider_hardware.S.o: /root/pico-sdk/src/rp2_common/pico_divider/divider_hardware.S
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/aylz/rp2040-fastboot-rebooter/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_39) "Building ASM object CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_divider/divider_hardware.S.o"
-	/usr/bin/arm-none-eabi-gcc $(ASM_DEFINES) $(ASM_INCLUDES) $(ASM_FLAGS) -o CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_divider/divider_hardware.S.o   -c /root/pico-sdk/src/rp2_common/pico_divider/divider_hardware.S
+CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_divider/divider_compiler.c.o: CMakeFiles/fastboot_rebooter.dir/flags.make
+CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_divider/divider_compiler.c.o: /root/pico-sdk/src/rp2_common/pico_divider/divider_compiler.c
+CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_divider/divider_compiler.c.o: CMakeFiles/fastboot_rebooter.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/aylz/2350/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_39) "Building C object CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_divider/divider_compiler.c.o"
+	/usr/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_divider/divider_compiler.c.o -MF CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_divider/divider_compiler.c.o.d -o CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_divider/divider_compiler.c.o -c /root/pico-sdk/src/rp2_common/pico_divider/divider_compiler.c
 
-CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_divider/divider_hardware.S.i: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing ASM source to CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_divider/divider_hardware.S.i"
-	/usr/bin/arm-none-eabi-gcc $(ASM_DEFINES) $(ASM_INCLUDES) $(ASM_FLAGS) -E /root/pico-sdk/src/rp2_common/pico_divider/divider_hardware.S > CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_divider/divider_hardware.S.i
+CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_divider/divider_compiler.c.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing C source to CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_divider/divider_compiler.c.i"
+	/usr/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -E /root/pico-sdk/src/rp2_common/pico_divider/divider_compiler.c > CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_divider/divider_compiler.c.i
 
-CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_divider/divider_hardware.S.s: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling ASM source to assembly CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_divider/divider_hardware.S.s"
-	/usr/bin/arm-none-eabi-gcc $(ASM_DEFINES) $(ASM_INCLUDES) $(ASM_FLAGS) -S /root/pico-sdk/src/rp2_common/pico_divider/divider_hardware.S -o CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_divider/divider_hardware.S.s
-
-CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_double/double_aeabi_rp2040.S.o: CMakeFiles/fastboot_rebooter.dir/flags.make
-CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_double/double_aeabi_rp2040.S.o: /root/pico-sdk/src/rp2_common/pico_double/double_aeabi_rp2040.S
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/aylz/rp2040-fastboot-rebooter/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_40) "Building ASM object CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_double/double_aeabi_rp2040.S.o"
-	/usr/bin/arm-none-eabi-gcc $(ASM_DEFINES) $(ASM_INCLUDES) $(ASM_FLAGS) -o CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_double/double_aeabi_rp2040.S.o   -c /root/pico-sdk/src/rp2_common/pico_double/double_aeabi_rp2040.S
-
-CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_double/double_aeabi_rp2040.S.i: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing ASM source to CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_double/double_aeabi_rp2040.S.i"
-	/usr/bin/arm-none-eabi-gcc $(ASM_DEFINES) $(ASM_INCLUDES) $(ASM_FLAGS) -E /root/pico-sdk/src/rp2_common/pico_double/double_aeabi_rp2040.S > CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_double/double_aeabi_rp2040.S.i
-
-CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_double/double_aeabi_rp2040.S.s: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling ASM source to assembly CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_double/double_aeabi_rp2040.S.s"
-	/usr/bin/arm-none-eabi-gcc $(ASM_DEFINES) $(ASM_INCLUDES) $(ASM_FLAGS) -S /root/pico-sdk/src/rp2_common/pico_double/double_aeabi_rp2040.S -o CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_double/double_aeabi_rp2040.S.s
-
-CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_double/double_init_rom_rp2040.c.o: CMakeFiles/fastboot_rebooter.dir/flags.make
-CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_double/double_init_rom_rp2040.c.o: /root/pico-sdk/src/rp2_common/pico_double/double_init_rom_rp2040.c
-CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_double/double_init_rom_rp2040.c.o: CMakeFiles/fastboot_rebooter.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/aylz/rp2040-fastboot-rebooter/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_41) "Building C object CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_double/double_init_rom_rp2040.c.o"
-	/usr/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_double/double_init_rom_rp2040.c.o -MF CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_double/double_init_rom_rp2040.c.o.d -o CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_double/double_init_rom_rp2040.c.o -c /root/pico-sdk/src/rp2_common/pico_double/double_init_rom_rp2040.c
-
-CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_double/double_init_rom_rp2040.c.i: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing C source to CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_double/double_init_rom_rp2040.c.i"
-	/usr/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -E /root/pico-sdk/src/rp2_common/pico_double/double_init_rom_rp2040.c > CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_double/double_init_rom_rp2040.c.i
-
-CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_double/double_init_rom_rp2040.c.s: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling C source to assembly CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_double/double_init_rom_rp2040.c.s"
-	/usr/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S /root/pico-sdk/src/rp2_common/pico_double/double_init_rom_rp2040.c -o CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_double/double_init_rom_rp2040.c.s
+CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_divider/divider_compiler.c.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling C source to assembly CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_divider/divider_compiler.c.s"
+	/usr/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S /root/pico-sdk/src/rp2_common/pico_divider/divider_compiler.c -o CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_divider/divider_compiler.c.s
 
 CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_double/double_math.c.o: CMakeFiles/fastboot_rebooter.dir/flags.make
 CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_double/double_math.c.o: /root/pico-sdk/src/rp2_common/pico_double/double_math.c
 CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_double/double_math.c.o: CMakeFiles/fastboot_rebooter.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/aylz/rp2040-fastboot-rebooter/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_42) "Building C object CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_double/double_math.c.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/aylz/2350/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_40) "Building C object CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_double/double_math.c.o"
 	/usr/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_double/double_math.c.o -MF CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_double/double_math.c.o.d -o CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_double/double_math.c.o -c /root/pico-sdk/src/rp2_common/pico_double/double_math.c
 
 CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_double/double_math.c.i: cmake_force
@@ -652,63 +627,62 @@ CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_double/double
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling C source to assembly CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_double/double_math.c.s"
 	/usr/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S /root/pico-sdk/src/rp2_common/pico_double/double_math.c -o CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_double/double_math.c.s
 
-CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_double/double_v1_rom_shim_rp2040.S.o: CMakeFiles/fastboot_rebooter.dir/flags.make
-CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_double/double_v1_rom_shim_rp2040.S.o: /root/pico-sdk/src/rp2_common/pico_double/double_v1_rom_shim_rp2040.S
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/aylz/rp2040-fastboot-rebooter/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_43) "Building ASM object CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_double/double_v1_rom_shim_rp2040.S.o"
-	/usr/bin/arm-none-eabi-gcc $(ASM_DEFINES) $(ASM_INCLUDES) $(ASM_FLAGS) -o CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_double/double_v1_rom_shim_rp2040.S.o   -c /root/pico-sdk/src/rp2_common/pico_double/double_v1_rom_shim_rp2040.S
+CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_double/double_aeabi_dcp.S.o: CMakeFiles/fastboot_rebooter.dir/flags.make
+CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_double/double_aeabi_dcp.S.o: /root/pico-sdk/src/rp2_common/pico_double/double_aeabi_dcp.S
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/aylz/2350/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_41) "Building ASM object CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_double/double_aeabi_dcp.S.o"
+	/usr/bin/arm-none-eabi-gcc $(ASM_DEFINES) $(ASM_INCLUDES) $(ASM_FLAGS) -o CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_double/double_aeabi_dcp.S.o   -c /root/pico-sdk/src/rp2_common/pico_double/double_aeabi_dcp.S
 
-CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_double/double_v1_rom_shim_rp2040.S.i: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing ASM source to CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_double/double_v1_rom_shim_rp2040.S.i"
-	/usr/bin/arm-none-eabi-gcc $(ASM_DEFINES) $(ASM_INCLUDES) $(ASM_FLAGS) -E /root/pico-sdk/src/rp2_common/pico_double/double_v1_rom_shim_rp2040.S > CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_double/double_v1_rom_shim_rp2040.S.i
+CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_double/double_aeabi_dcp.S.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing ASM source to CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_double/double_aeabi_dcp.S.i"
+	/usr/bin/arm-none-eabi-gcc $(ASM_DEFINES) $(ASM_INCLUDES) $(ASM_FLAGS) -E /root/pico-sdk/src/rp2_common/pico_double/double_aeabi_dcp.S > CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_double/double_aeabi_dcp.S.i
 
-CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_double/double_v1_rom_shim_rp2040.S.s: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling ASM source to assembly CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_double/double_v1_rom_shim_rp2040.S.s"
-	/usr/bin/arm-none-eabi-gcc $(ASM_DEFINES) $(ASM_INCLUDES) $(ASM_FLAGS) -S /root/pico-sdk/src/rp2_common/pico_double/double_v1_rom_shim_rp2040.S -o CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_double/double_v1_rom_shim_rp2040.S.s
+CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_double/double_aeabi_dcp.S.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling ASM source to assembly CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_double/double_aeabi_dcp.S.s"
+	/usr/bin/arm-none-eabi-gcc $(ASM_DEFINES) $(ASM_INCLUDES) $(ASM_FLAGS) -S /root/pico-sdk/src/rp2_common/pico_double/double_aeabi_dcp.S -o CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_double/double_aeabi_dcp.S.s
 
-CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_int64_ops/pico_int64_ops_aeabi.S.o: CMakeFiles/fastboot_rebooter.dir/flags.make
-CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_int64_ops/pico_int64_ops_aeabi.S.o: /root/pico-sdk/src/rp2_common/pico_int64_ops/pico_int64_ops_aeabi.S
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/aylz/rp2040-fastboot-rebooter/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_44) "Building ASM object CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_int64_ops/pico_int64_ops_aeabi.S.o"
-	/usr/bin/arm-none-eabi-gcc $(ASM_DEFINES) $(ASM_INCLUDES) $(ASM_FLAGS) -o CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_int64_ops/pico_int64_ops_aeabi.S.o   -c /root/pico-sdk/src/rp2_common/pico_int64_ops/pico_int64_ops_aeabi.S
+CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_double/double_fma_dcp.S.o: CMakeFiles/fastboot_rebooter.dir/flags.make
+CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_double/double_fma_dcp.S.o: /root/pico-sdk/src/rp2_common/pico_double/double_fma_dcp.S
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/aylz/2350/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_42) "Building ASM object CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_double/double_fma_dcp.S.o"
+	/usr/bin/arm-none-eabi-gcc $(ASM_DEFINES) $(ASM_INCLUDES) $(ASM_FLAGS) -o CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_double/double_fma_dcp.S.o   -c /root/pico-sdk/src/rp2_common/pico_double/double_fma_dcp.S
 
-CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_int64_ops/pico_int64_ops_aeabi.S.i: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing ASM source to CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_int64_ops/pico_int64_ops_aeabi.S.i"
-	/usr/bin/arm-none-eabi-gcc $(ASM_DEFINES) $(ASM_INCLUDES) $(ASM_FLAGS) -E /root/pico-sdk/src/rp2_common/pico_int64_ops/pico_int64_ops_aeabi.S > CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_int64_ops/pico_int64_ops_aeabi.S.i
+CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_double/double_fma_dcp.S.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing ASM source to CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_double/double_fma_dcp.S.i"
+	/usr/bin/arm-none-eabi-gcc $(ASM_DEFINES) $(ASM_INCLUDES) $(ASM_FLAGS) -E /root/pico-sdk/src/rp2_common/pico_double/double_fma_dcp.S > CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_double/double_fma_dcp.S.i
 
-CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_int64_ops/pico_int64_ops_aeabi.S.s: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling ASM source to assembly CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_int64_ops/pico_int64_ops_aeabi.S.s"
-	/usr/bin/arm-none-eabi-gcc $(ASM_DEFINES) $(ASM_INCLUDES) $(ASM_FLAGS) -S /root/pico-sdk/src/rp2_common/pico_int64_ops/pico_int64_ops_aeabi.S -o CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_int64_ops/pico_int64_ops_aeabi.S.s
+CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_double/double_fma_dcp.S.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling ASM source to assembly CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_double/double_fma_dcp.S.s"
+	/usr/bin/arm-none-eabi-gcc $(ASM_DEFINES) $(ASM_INCLUDES) $(ASM_FLAGS) -S /root/pico-sdk/src/rp2_common/pico_double/double_fma_dcp.S -o CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_double/double_fma_dcp.S.s
 
-CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_float/float_aeabi_rp2040.S.o: CMakeFiles/fastboot_rebooter.dir/flags.make
-CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_float/float_aeabi_rp2040.S.o: /root/pico-sdk/src/rp2_common/pico_float/float_aeabi_rp2040.S
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/aylz/rp2040-fastboot-rebooter/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_45) "Building ASM object CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_float/float_aeabi_rp2040.S.o"
-	/usr/bin/arm-none-eabi-gcc $(ASM_DEFINES) $(ASM_INCLUDES) $(ASM_FLAGS) -o CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_float/float_aeabi_rp2040.S.o   -c /root/pico-sdk/src/rp2_common/pico_float/float_aeabi_rp2040.S
+CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_double/double_sci_m33.S.o: CMakeFiles/fastboot_rebooter.dir/flags.make
+CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_double/double_sci_m33.S.o: /root/pico-sdk/src/rp2_common/pico_double/double_sci_m33.S
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/aylz/2350/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_43) "Building ASM object CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_double/double_sci_m33.S.o"
+	/usr/bin/arm-none-eabi-gcc $(ASM_DEFINES) $(ASM_INCLUDES) $(ASM_FLAGS) -o CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_double/double_sci_m33.S.o   -c /root/pico-sdk/src/rp2_common/pico_double/double_sci_m33.S
 
-CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_float/float_aeabi_rp2040.S.i: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing ASM source to CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_float/float_aeabi_rp2040.S.i"
-	/usr/bin/arm-none-eabi-gcc $(ASM_DEFINES) $(ASM_INCLUDES) $(ASM_FLAGS) -E /root/pico-sdk/src/rp2_common/pico_float/float_aeabi_rp2040.S > CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_float/float_aeabi_rp2040.S.i
+CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_double/double_sci_m33.S.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing ASM source to CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_double/double_sci_m33.S.i"
+	/usr/bin/arm-none-eabi-gcc $(ASM_DEFINES) $(ASM_INCLUDES) $(ASM_FLAGS) -E /root/pico-sdk/src/rp2_common/pico_double/double_sci_m33.S > CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_double/double_sci_m33.S.i
 
-CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_float/float_aeabi_rp2040.S.s: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling ASM source to assembly CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_float/float_aeabi_rp2040.S.s"
-	/usr/bin/arm-none-eabi-gcc $(ASM_DEFINES) $(ASM_INCLUDES) $(ASM_FLAGS) -S /root/pico-sdk/src/rp2_common/pico_float/float_aeabi_rp2040.S -o CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_float/float_aeabi_rp2040.S.s
+CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_double/double_sci_m33.S.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling ASM source to assembly CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_double/double_sci_m33.S.s"
+	/usr/bin/arm-none-eabi-gcc $(ASM_DEFINES) $(ASM_INCLUDES) $(ASM_FLAGS) -S /root/pico-sdk/src/rp2_common/pico_double/double_sci_m33.S -o CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_double/double_sci_m33.S.s
 
-CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_float/float_init_rom_rp2040.c.o: CMakeFiles/fastboot_rebooter.dir/flags.make
-CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_float/float_init_rom_rp2040.c.o: /root/pico-sdk/src/rp2_common/pico_float/float_init_rom_rp2040.c
-CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_float/float_init_rom_rp2040.c.o: CMakeFiles/fastboot_rebooter.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/aylz/rp2040-fastboot-rebooter/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_46) "Building C object CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_float/float_init_rom_rp2040.c.o"
-	/usr/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_float/float_init_rom_rp2040.c.o -MF CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_float/float_init_rom_rp2040.c.o.d -o CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_float/float_init_rom_rp2040.c.o -c /root/pico-sdk/src/rp2_common/pico_float/float_init_rom_rp2040.c
+CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_double/double_conv_m33.S.o: CMakeFiles/fastboot_rebooter.dir/flags.make
+CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_double/double_conv_m33.S.o: /root/pico-sdk/src/rp2_common/pico_double/double_conv_m33.S
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/aylz/2350/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_44) "Building ASM object CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_double/double_conv_m33.S.o"
+	/usr/bin/arm-none-eabi-gcc $(ASM_DEFINES) $(ASM_INCLUDES) $(ASM_FLAGS) -o CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_double/double_conv_m33.S.o   -c /root/pico-sdk/src/rp2_common/pico_double/double_conv_m33.S
 
-CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_float/float_init_rom_rp2040.c.i: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing C source to CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_float/float_init_rom_rp2040.c.i"
-	/usr/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -E /root/pico-sdk/src/rp2_common/pico_float/float_init_rom_rp2040.c > CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_float/float_init_rom_rp2040.c.i
+CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_double/double_conv_m33.S.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing ASM source to CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_double/double_conv_m33.S.i"
+	/usr/bin/arm-none-eabi-gcc $(ASM_DEFINES) $(ASM_INCLUDES) $(ASM_FLAGS) -E /root/pico-sdk/src/rp2_common/pico_double/double_conv_m33.S > CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_double/double_conv_m33.S.i
 
-CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_float/float_init_rom_rp2040.c.s: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling C source to assembly CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_float/float_init_rom_rp2040.c.s"
-	/usr/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S /root/pico-sdk/src/rp2_common/pico_float/float_init_rom_rp2040.c -o CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_float/float_init_rom_rp2040.c.s
+CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_double/double_conv_m33.S.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling ASM source to assembly CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_double/double_conv_m33.S.s"
+	/usr/bin/arm-none-eabi-gcc $(ASM_DEFINES) $(ASM_INCLUDES) $(ASM_FLAGS) -S /root/pico-sdk/src/rp2_common/pico_double/double_conv_m33.S -o CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_double/double_conv_m33.S.s
 
 CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_float/float_math.c.o: CMakeFiles/fastboot_rebooter.dir/flags.make
 CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_float/float_math.c.o: /root/pico-sdk/src/rp2_common/pico_float/float_math.c
 CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_float/float_math.c.o: CMakeFiles/fastboot_rebooter.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/aylz/rp2040-fastboot-rebooter/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_47) "Building C object CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_float/float_math.c.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/aylz/2350/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_45) "Building C object CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_float/float_math.c.o"
 	/usr/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_float/float_math.c.o -MF CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_float/float_math.c.o.d -o CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_float/float_math.c.o -c /root/pico-sdk/src/rp2_common/pico_float/float_math.c
 
 CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_float/float_math.c.i: cmake_force
@@ -719,23 +693,49 @@ CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_float/float_m
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling C source to assembly CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_float/float_math.c.s"
 	/usr/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S /root/pico-sdk/src/rp2_common/pico_float/float_math.c -o CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_float/float_math.c.s
 
-CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_float/float_v1_rom_shim_rp2040.S.o: CMakeFiles/fastboot_rebooter.dir/flags.make
-CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_float/float_v1_rom_shim_rp2040.S.o: /root/pico-sdk/src/rp2_common/pico_float/float_v1_rom_shim_rp2040.S
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/aylz/rp2040-fastboot-rebooter/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_48) "Building ASM object CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_float/float_v1_rom_shim_rp2040.S.o"
-	/usr/bin/arm-none-eabi-gcc $(ASM_DEFINES) $(ASM_INCLUDES) $(ASM_FLAGS) -o CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_float/float_v1_rom_shim_rp2040.S.o   -c /root/pico-sdk/src/rp2_common/pico_float/float_v1_rom_shim_rp2040.S
+CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_float/float_conv32_vfp.S.o: CMakeFiles/fastboot_rebooter.dir/flags.make
+CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_float/float_conv32_vfp.S.o: /root/pico-sdk/src/rp2_common/pico_float/float_conv32_vfp.S
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/aylz/2350/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_46) "Building ASM object CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_float/float_conv32_vfp.S.o"
+	/usr/bin/arm-none-eabi-gcc $(ASM_DEFINES) $(ASM_INCLUDES) $(ASM_FLAGS) -o CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_float/float_conv32_vfp.S.o   -c /root/pico-sdk/src/rp2_common/pico_float/float_conv32_vfp.S
 
-CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_float/float_v1_rom_shim_rp2040.S.i: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing ASM source to CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_float/float_v1_rom_shim_rp2040.S.i"
-	/usr/bin/arm-none-eabi-gcc $(ASM_DEFINES) $(ASM_INCLUDES) $(ASM_FLAGS) -E /root/pico-sdk/src/rp2_common/pico_float/float_v1_rom_shim_rp2040.S > CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_float/float_v1_rom_shim_rp2040.S.i
+CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_float/float_conv32_vfp.S.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing ASM source to CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_float/float_conv32_vfp.S.i"
+	/usr/bin/arm-none-eabi-gcc $(ASM_DEFINES) $(ASM_INCLUDES) $(ASM_FLAGS) -E /root/pico-sdk/src/rp2_common/pico_float/float_conv32_vfp.S > CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_float/float_conv32_vfp.S.i
 
-CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_float/float_v1_rom_shim_rp2040.S.s: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling ASM source to assembly CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_float/float_v1_rom_shim_rp2040.S.s"
-	/usr/bin/arm-none-eabi-gcc $(ASM_DEFINES) $(ASM_INCLUDES) $(ASM_FLAGS) -S /root/pico-sdk/src/rp2_common/pico_float/float_v1_rom_shim_rp2040.S -o CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_float/float_v1_rom_shim_rp2040.S.s
+CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_float/float_conv32_vfp.S.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling ASM source to assembly CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_float/float_conv32_vfp.S.s"
+	/usr/bin/arm-none-eabi-gcc $(ASM_DEFINES) $(ASM_INCLUDES) $(ASM_FLAGS) -S /root/pico-sdk/src/rp2_common/pico_float/float_conv32_vfp.S -o CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_float/float_conv32_vfp.S.s
+
+CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_float/float_common_m33.S.o: CMakeFiles/fastboot_rebooter.dir/flags.make
+CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_float/float_common_m33.S.o: /root/pico-sdk/src/rp2_common/pico_float/float_common_m33.S
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/aylz/2350/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_47) "Building ASM object CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_float/float_common_m33.S.o"
+	/usr/bin/arm-none-eabi-gcc $(ASM_DEFINES) $(ASM_INCLUDES) $(ASM_FLAGS) -o CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_float/float_common_m33.S.o   -c /root/pico-sdk/src/rp2_common/pico_float/float_common_m33.S
+
+CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_float/float_common_m33.S.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing ASM source to CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_float/float_common_m33.S.i"
+	/usr/bin/arm-none-eabi-gcc $(ASM_DEFINES) $(ASM_INCLUDES) $(ASM_FLAGS) -E /root/pico-sdk/src/rp2_common/pico_float/float_common_m33.S > CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_float/float_common_m33.S.i
+
+CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_float/float_common_m33.S.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling ASM source to assembly CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_float/float_common_m33.S.s"
+	/usr/bin/arm-none-eabi-gcc $(ASM_DEFINES) $(ASM_INCLUDES) $(ASM_FLAGS) -S /root/pico-sdk/src/rp2_common/pico_float/float_common_m33.S -o CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_float/float_common_m33.S.s
+
+CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_float/float_sci_m33_vfp.S.o: CMakeFiles/fastboot_rebooter.dir/flags.make
+CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_float/float_sci_m33_vfp.S.o: /root/pico-sdk/src/rp2_common/pico_float/float_sci_m33_vfp.S
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/aylz/2350/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_48) "Building ASM object CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_float/float_sci_m33_vfp.S.o"
+	/usr/bin/arm-none-eabi-gcc $(ASM_DEFINES) $(ASM_INCLUDES) $(ASM_FLAGS) -o CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_float/float_sci_m33_vfp.S.o   -c /root/pico-sdk/src/rp2_common/pico_float/float_sci_m33_vfp.S
+
+CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_float/float_sci_m33_vfp.S.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing ASM source to CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_float/float_sci_m33_vfp.S.i"
+	/usr/bin/arm-none-eabi-gcc $(ASM_DEFINES) $(ASM_INCLUDES) $(ASM_FLAGS) -E /root/pico-sdk/src/rp2_common/pico_float/float_sci_m33_vfp.S > CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_float/float_sci_m33_vfp.S.i
+
+CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_float/float_sci_m33_vfp.S.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling ASM source to assembly CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_float/float_sci_m33_vfp.S.s"
+	/usr/bin/arm-none-eabi-gcc $(ASM_DEFINES) $(ASM_INCLUDES) $(ASM_FLAGS) -S /root/pico-sdk/src/rp2_common/pico_float/float_sci_m33_vfp.S -o CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_float/float_sci_m33_vfp.S.s
 
 CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_malloc/malloc.c.o: CMakeFiles/fastboot_rebooter.dir/flags.make
 CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_malloc/malloc.c.o: /root/pico-sdk/src/rp2_common/pico_malloc/malloc.c
 CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_malloc/malloc.c.o: CMakeFiles/fastboot_rebooter.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/aylz/rp2040-fastboot-rebooter/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_49) "Building C object CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_malloc/malloc.c.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/aylz/2350/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_49) "Building C object CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_malloc/malloc.c.o"
 	/usr/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_malloc/malloc.c.o -MF CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_malloc/malloc.c.o.d -o CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_malloc/malloc.c.o -c /root/pico-sdk/src/rp2_common/pico_malloc/malloc.c
 
 CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_malloc/malloc.c.i: cmake_force
@@ -746,23 +746,10 @@ CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_malloc/malloc
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling C source to assembly CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_malloc/malloc.c.s"
 	/usr/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S /root/pico-sdk/src/rp2_common/pico_malloc/malloc.c -o CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_malloc/malloc.c.s
 
-CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_mem_ops/mem_ops_aeabi.S.o: CMakeFiles/fastboot_rebooter.dir/flags.make
-CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_mem_ops/mem_ops_aeabi.S.o: /root/pico-sdk/src/rp2_common/pico_mem_ops/mem_ops_aeabi.S
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/aylz/rp2040-fastboot-rebooter/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_50) "Building ASM object CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_mem_ops/mem_ops_aeabi.S.o"
-	/usr/bin/arm-none-eabi-gcc $(ASM_DEFINES) $(ASM_INCLUDES) $(ASM_FLAGS) -o CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_mem_ops/mem_ops_aeabi.S.o   -c /root/pico-sdk/src/rp2_common/pico_mem_ops/mem_ops_aeabi.S
-
-CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_mem_ops/mem_ops_aeabi.S.i: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing ASM source to CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_mem_ops/mem_ops_aeabi.S.i"
-	/usr/bin/arm-none-eabi-gcc $(ASM_DEFINES) $(ASM_INCLUDES) $(ASM_FLAGS) -E /root/pico-sdk/src/rp2_common/pico_mem_ops/mem_ops_aeabi.S > CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_mem_ops/mem_ops_aeabi.S.i
-
-CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_mem_ops/mem_ops_aeabi.S.s: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling ASM source to assembly CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_mem_ops/mem_ops_aeabi.S.s"
-	/usr/bin/arm-none-eabi-gcc $(ASM_DEFINES) $(ASM_INCLUDES) $(ASM_FLAGS) -S /root/pico-sdk/src/rp2_common/pico_mem_ops/mem_ops_aeabi.S -o CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_mem_ops/mem_ops_aeabi.S.s
-
 CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_atomic/atomic.c.o: CMakeFiles/fastboot_rebooter.dir/flags.make
 CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_atomic/atomic.c.o: /root/pico-sdk/src/rp2_common/pico_atomic/atomic.c
 CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_atomic/atomic.c.o: CMakeFiles/fastboot_rebooter.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/aylz/rp2040-fastboot-rebooter/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_51) "Building C object CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_atomic/atomic.c.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/aylz/2350/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_50) "Building C object CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_atomic/atomic.c.o"
 	/usr/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_atomic/atomic.c.o -MF CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_atomic/atomic.c.o.d -o CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_atomic/atomic.c.o -c /root/pico-sdk/src/rp2_common/pico_atomic/atomic.c
 
 CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_atomic/atomic.c.i: cmake_force
@@ -776,7 +763,7 @@ CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_atomic/atomic
 CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_cxx_options/new_delete.cpp.o: CMakeFiles/fastboot_rebooter.dir/flags.make
 CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_cxx_options/new_delete.cpp.o: /root/pico-sdk/src/rp2_common/pico_cxx_options/new_delete.cpp
 CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_cxx_options/new_delete.cpp.o: CMakeFiles/fastboot_rebooter.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/aylz/rp2040-fastboot-rebooter/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_52) "Building CXX object CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_cxx_options/new_delete.cpp.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/aylz/2350/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_51) "Building CXX object CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_cxx_options/new_delete.cpp.o"
 	/usr/bin/arm-none-eabi-g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_cxx_options/new_delete.cpp.o -MF CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_cxx_options/new_delete.cpp.o.d -o CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_cxx_options/new_delete.cpp.o -c /root/pico-sdk/src/rp2_common/pico_cxx_options/new_delete.cpp
 
 CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_cxx_options/new_delete.cpp.i: cmake_force
@@ -790,7 +777,7 @@ CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_cxx_options/n
 CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_standard_binary_info/standard_binary_info.c.o: CMakeFiles/fastboot_rebooter.dir/flags.make
 CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_standard_binary_info/standard_binary_info.c.o: /root/pico-sdk/src/rp2_common/pico_standard_binary_info/standard_binary_info.c
 CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_standard_binary_info/standard_binary_info.c.o: CMakeFiles/fastboot_rebooter.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/aylz/rp2040-fastboot-rebooter/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_53) "Building C object CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_standard_binary_info/standard_binary_info.c.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/aylz/2350/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_52) "Building C object CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_standard_binary_info/standard_binary_info.c.o"
 	/usr/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_standard_binary_info/standard_binary_info.c.o -MF CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_standard_binary_info/standard_binary_info.c.o.d -o CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_standard_binary_info/standard_binary_info.c.o -c /root/pico-sdk/src/rp2_common/pico_standard_binary_info/standard_binary_info.c
 
 CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_standard_binary_info/standard_binary_info.c.i: cmake_force
@@ -804,7 +791,7 @@ CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_standard_bina
 CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_printf/printf.c.o: CMakeFiles/fastboot_rebooter.dir/flags.make
 CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_printf/printf.c.o: /root/pico-sdk/src/rp2_common/pico_printf/printf.c
 CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_printf/printf.c.o: CMakeFiles/fastboot_rebooter.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/aylz/rp2040-fastboot-rebooter/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_54) "Building C object CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_printf/printf.c.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/aylz/2350/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_53) "Building C object CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_printf/printf.c.o"
 	/usr/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_printf/printf.c.o -MF CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_printf/printf.c.o.d -o CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_printf/printf.c.o -c /root/pico-sdk/src/rp2_common/pico_printf/printf.c
 
 CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_printf/printf.c.i: cmake_force
@@ -817,7 +804,7 @@ CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_printf/printf
 
 CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_crt0/crt0.S.o: CMakeFiles/fastboot_rebooter.dir/flags.make
 CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_crt0/crt0.S.o: /root/pico-sdk/src/rp2_common/pico_crt0/crt0.S
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/aylz/rp2040-fastboot-rebooter/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_55) "Building ASM object CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_crt0/crt0.S.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/aylz/2350/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_54) "Building ASM object CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_crt0/crt0.S.o"
 	/usr/bin/arm-none-eabi-gcc $(ASM_DEFINES) $(ASM_INCLUDES) $(ASM_FLAGS) -o CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_crt0/crt0.S.o   -c /root/pico-sdk/src/rp2_common/pico_crt0/crt0.S
 
 CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_crt0/crt0.S.i: cmake_force
@@ -831,7 +818,7 @@ CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_crt0/crt0.S.s
 CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_clib_interface/newlib_interface.c.o: CMakeFiles/fastboot_rebooter.dir/flags.make
 CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_clib_interface/newlib_interface.c.o: /root/pico-sdk/src/rp2_common/pico_clib_interface/newlib_interface.c
 CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_clib_interface/newlib_interface.c.o: CMakeFiles/fastboot_rebooter.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/aylz/rp2040-fastboot-rebooter/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_56) "Building C object CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_clib_interface/newlib_interface.c.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/aylz/2350/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_55) "Building C object CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_clib_interface/newlib_interface.c.o"
 	/usr/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_clib_interface/newlib_interface.c.o -MF CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_clib_interface/newlib_interface.c.o.d -o CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_clib_interface/newlib_interface.c.o -c /root/pico-sdk/src/rp2_common/pico_clib_interface/newlib_interface.c
 
 CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_clib_interface/newlib_interface.c.i: cmake_force
@@ -845,7 +832,7 @@ CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_clib_interfac
 CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_stdio/stdio.c.o: CMakeFiles/fastboot_rebooter.dir/flags.make
 CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_stdio/stdio.c.o: /root/pico-sdk/src/rp2_common/pico_stdio/stdio.c
 CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_stdio/stdio.c.o: CMakeFiles/fastboot_rebooter.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/aylz/rp2040-fastboot-rebooter/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_57) "Building C object CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_stdio/stdio.c.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/aylz/2350/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_56) "Building C object CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_stdio/stdio.c.o"
 	/usr/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_stdio/stdio.c.o -MF CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_stdio/stdio.c.o.d -o CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_stdio/stdio.c.o -c /root/pico-sdk/src/rp2_common/pico_stdio/stdio.c
 
 CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_stdio/stdio.c.i: cmake_force
@@ -859,7 +846,7 @@ CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_stdio/stdio.c
 CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_stdio_uart/stdio_uart.c.o: CMakeFiles/fastboot_rebooter.dir/flags.make
 CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_stdio_uart/stdio_uart.c.o: /root/pico-sdk/src/rp2_common/pico_stdio_uart/stdio_uart.c
 CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_stdio_uart/stdio_uart.c.o: CMakeFiles/fastboot_rebooter.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/aylz/rp2040-fastboot-rebooter/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_58) "Building C object CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_stdio_uart/stdio_uart.c.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/aylz/2350/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_57) "Building C object CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_stdio_uart/stdio_uart.c.o"
 	/usr/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_stdio_uart/stdio_uart.c.o -MF CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_stdio_uart/stdio_uart.c.o.d -o CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_stdio_uart/stdio_uart.c.o -c /root/pico-sdk/src/rp2_common/pico_stdio_uart/stdio_uart.c
 
 CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_stdio_uart/stdio_uart.c.i: cmake_force
@@ -873,7 +860,7 @@ CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_stdio_uart/st
 CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/lib/tinyusb/src/portable/raspberrypi/rp2040/hcd_rp2040.c.o: CMakeFiles/fastboot_rebooter.dir/flags.make
 CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/lib/tinyusb/src/portable/raspberrypi/rp2040/hcd_rp2040.c.o: /root/pico-sdk/lib/tinyusb/src/portable/raspberrypi/rp2040/hcd_rp2040.c
 CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/lib/tinyusb/src/portable/raspberrypi/rp2040/hcd_rp2040.c.o: CMakeFiles/fastboot_rebooter.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/aylz/rp2040-fastboot-rebooter/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_59) "Building C object CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/lib/tinyusb/src/portable/raspberrypi/rp2040/hcd_rp2040.c.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/aylz/2350/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_58) "Building C object CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/lib/tinyusb/src/portable/raspberrypi/rp2040/hcd_rp2040.c.o"
 	/usr/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/lib/tinyusb/src/portable/raspberrypi/rp2040/hcd_rp2040.c.o -MF CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/lib/tinyusb/src/portable/raspberrypi/rp2040/hcd_rp2040.c.o.d -o CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/lib/tinyusb/src/portable/raspberrypi/rp2040/hcd_rp2040.c.o -c /root/pico-sdk/lib/tinyusb/src/portable/raspberrypi/rp2040/hcd_rp2040.c
 
 CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/lib/tinyusb/src/portable/raspberrypi/rp2040/hcd_rp2040.c.i: cmake_force
@@ -887,7 +874,7 @@ CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/lib/tinyusb/src/portable/raspberr
 CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/lib/tinyusb/src/portable/raspberrypi/rp2040/rp2040_usb.c.o: CMakeFiles/fastboot_rebooter.dir/flags.make
 CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/lib/tinyusb/src/portable/raspberrypi/rp2040/rp2040_usb.c.o: /root/pico-sdk/lib/tinyusb/src/portable/raspberrypi/rp2040/rp2040_usb.c
 CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/lib/tinyusb/src/portable/raspberrypi/rp2040/rp2040_usb.c.o: CMakeFiles/fastboot_rebooter.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/aylz/rp2040-fastboot-rebooter/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_60) "Building C object CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/lib/tinyusb/src/portable/raspberrypi/rp2040/rp2040_usb.c.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/aylz/2350/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_59) "Building C object CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/lib/tinyusb/src/portable/raspberrypi/rp2040/rp2040_usb.c.o"
 	/usr/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/lib/tinyusb/src/portable/raspberrypi/rp2040/rp2040_usb.c.o -MF CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/lib/tinyusb/src/portable/raspberrypi/rp2040/rp2040_usb.c.o.d -o CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/lib/tinyusb/src/portable/raspberrypi/rp2040/rp2040_usb.c.o -c /root/pico-sdk/lib/tinyusb/src/portable/raspberrypi/rp2040/rp2040_usb.c
 
 CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/lib/tinyusb/src/portable/raspberrypi/rp2040/rp2040_usb.c.i: cmake_force
@@ -901,7 +888,7 @@ CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/lib/tinyusb/src/portable/raspberr
 CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/lib/tinyusb/src/host/usbh.c.o: CMakeFiles/fastboot_rebooter.dir/flags.make
 CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/lib/tinyusb/src/host/usbh.c.o: /root/pico-sdk/lib/tinyusb/src/host/usbh.c
 CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/lib/tinyusb/src/host/usbh.c.o: CMakeFiles/fastboot_rebooter.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/aylz/rp2040-fastboot-rebooter/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_61) "Building C object CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/lib/tinyusb/src/host/usbh.c.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/aylz/2350/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_60) "Building C object CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/lib/tinyusb/src/host/usbh.c.o"
 	/usr/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/lib/tinyusb/src/host/usbh.c.o -MF CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/lib/tinyusb/src/host/usbh.c.o.d -o CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/lib/tinyusb/src/host/usbh.c.o -c /root/pico-sdk/lib/tinyusb/src/host/usbh.c
 
 CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/lib/tinyusb/src/host/usbh.c.i: cmake_force
@@ -915,7 +902,7 @@ CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/lib/tinyusb/src/host/usbh.c.s: cm
 CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/lib/tinyusb/src/host/hub.c.o: CMakeFiles/fastboot_rebooter.dir/flags.make
 CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/lib/tinyusb/src/host/hub.c.o: /root/pico-sdk/lib/tinyusb/src/host/hub.c
 CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/lib/tinyusb/src/host/hub.c.o: CMakeFiles/fastboot_rebooter.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/aylz/rp2040-fastboot-rebooter/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_62) "Building C object CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/lib/tinyusb/src/host/hub.c.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/aylz/2350/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_61) "Building C object CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/lib/tinyusb/src/host/hub.c.o"
 	/usr/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/lib/tinyusb/src/host/hub.c.o -MF CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/lib/tinyusb/src/host/hub.c.o.d -o CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/lib/tinyusb/src/host/hub.c.o -c /root/pico-sdk/lib/tinyusb/src/host/hub.c
 
 CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/lib/tinyusb/src/host/hub.c.i: cmake_force
@@ -929,7 +916,7 @@ CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/lib/tinyusb/src/host/hub.c.s: cma
 CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/lib/tinyusb/src/class/cdc/cdc_host.c.o: CMakeFiles/fastboot_rebooter.dir/flags.make
 CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/lib/tinyusb/src/class/cdc/cdc_host.c.o: /root/pico-sdk/lib/tinyusb/src/class/cdc/cdc_host.c
 CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/lib/tinyusb/src/class/cdc/cdc_host.c.o: CMakeFiles/fastboot_rebooter.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/aylz/rp2040-fastboot-rebooter/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_63) "Building C object CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/lib/tinyusb/src/class/cdc/cdc_host.c.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/aylz/2350/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_62) "Building C object CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/lib/tinyusb/src/class/cdc/cdc_host.c.o"
 	/usr/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/lib/tinyusb/src/class/cdc/cdc_host.c.o -MF CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/lib/tinyusb/src/class/cdc/cdc_host.c.o.d -o CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/lib/tinyusb/src/class/cdc/cdc_host.c.o -c /root/pico-sdk/lib/tinyusb/src/class/cdc/cdc_host.c
 
 CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/lib/tinyusb/src/class/cdc/cdc_host.c.i: cmake_force
@@ -943,7 +930,7 @@ CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/lib/tinyusb/src/class/cdc/cdc_hos
 CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/lib/tinyusb/src/class/hid/hid_host.c.o: CMakeFiles/fastboot_rebooter.dir/flags.make
 CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/lib/tinyusb/src/class/hid/hid_host.c.o: /root/pico-sdk/lib/tinyusb/src/class/hid/hid_host.c
 CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/lib/tinyusb/src/class/hid/hid_host.c.o: CMakeFiles/fastboot_rebooter.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/aylz/rp2040-fastboot-rebooter/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_64) "Building C object CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/lib/tinyusb/src/class/hid/hid_host.c.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/aylz/2350/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_63) "Building C object CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/lib/tinyusb/src/class/hid/hid_host.c.o"
 	/usr/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/lib/tinyusb/src/class/hid/hid_host.c.o -MF CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/lib/tinyusb/src/class/hid/hid_host.c.o.d -o CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/lib/tinyusb/src/class/hid/hid_host.c.o -c /root/pico-sdk/lib/tinyusb/src/class/hid/hid_host.c
 
 CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/lib/tinyusb/src/class/hid/hid_host.c.i: cmake_force
@@ -957,7 +944,7 @@ CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/lib/tinyusb/src/class/hid/hid_hos
 CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/lib/tinyusb/src/class/msc/msc_host.c.o: CMakeFiles/fastboot_rebooter.dir/flags.make
 CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/lib/tinyusb/src/class/msc/msc_host.c.o: /root/pico-sdk/lib/tinyusb/src/class/msc/msc_host.c
 CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/lib/tinyusb/src/class/msc/msc_host.c.o: CMakeFiles/fastboot_rebooter.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/aylz/rp2040-fastboot-rebooter/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_65) "Building C object CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/lib/tinyusb/src/class/msc/msc_host.c.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/aylz/2350/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_64) "Building C object CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/lib/tinyusb/src/class/msc/msc_host.c.o"
 	/usr/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/lib/tinyusb/src/class/msc/msc_host.c.o -MF CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/lib/tinyusb/src/class/msc/msc_host.c.o.d -o CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/lib/tinyusb/src/class/msc/msc_host.c.o -c /root/pico-sdk/lib/tinyusb/src/class/msc/msc_host.c
 
 CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/lib/tinyusb/src/class/msc/msc_host.c.i: cmake_force
@@ -971,7 +958,7 @@ CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/lib/tinyusb/src/class/msc/msc_hos
 CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/lib/tinyusb/src/class/vendor/vendor_host.c.o: CMakeFiles/fastboot_rebooter.dir/flags.make
 CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/lib/tinyusb/src/class/vendor/vendor_host.c.o: /root/pico-sdk/lib/tinyusb/src/class/vendor/vendor_host.c
 CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/lib/tinyusb/src/class/vendor/vendor_host.c.o: CMakeFiles/fastboot_rebooter.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/aylz/rp2040-fastboot-rebooter/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_66) "Building C object CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/lib/tinyusb/src/class/vendor/vendor_host.c.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/aylz/2350/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_65) "Building C object CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/lib/tinyusb/src/class/vendor/vendor_host.c.o"
 	/usr/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/lib/tinyusb/src/class/vendor/vendor_host.c.o -MF CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/lib/tinyusb/src/class/vendor/vendor_host.c.o.d -o CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/lib/tinyusb/src/class/vendor/vendor_host.c.o -c /root/pico-sdk/lib/tinyusb/src/class/vendor/vendor_host.c
 
 CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/lib/tinyusb/src/class/vendor/vendor_host.c.i: cmake_force
@@ -985,7 +972,7 @@ CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/lib/tinyusb/src/class/vendor/vend
 CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/lib/tinyusb/src/tusb.c.o: CMakeFiles/fastboot_rebooter.dir/flags.make
 CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/lib/tinyusb/src/tusb.c.o: /root/pico-sdk/lib/tinyusb/src/tusb.c
 CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/lib/tinyusb/src/tusb.c.o: CMakeFiles/fastboot_rebooter.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/aylz/rp2040-fastboot-rebooter/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_67) "Building C object CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/lib/tinyusb/src/tusb.c.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/aylz/2350/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_66) "Building C object CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/lib/tinyusb/src/tusb.c.o"
 	/usr/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/lib/tinyusb/src/tusb.c.o -MF CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/lib/tinyusb/src/tusb.c.o.d -o CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/lib/tinyusb/src/tusb.c.o -c /root/pico-sdk/lib/tinyusb/src/tusb.c
 
 CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/lib/tinyusb/src/tusb.c.i: cmake_force
@@ -999,7 +986,7 @@ CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/lib/tinyusb/src/tusb.c.s: cmake_f
 CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/lib/tinyusb/src/common/tusb_fifo.c.o: CMakeFiles/fastboot_rebooter.dir/flags.make
 CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/lib/tinyusb/src/common/tusb_fifo.c.o: /root/pico-sdk/lib/tinyusb/src/common/tusb_fifo.c
 CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/lib/tinyusb/src/common/tusb_fifo.c.o: CMakeFiles/fastboot_rebooter.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/aylz/rp2040-fastboot-rebooter/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_68) "Building C object CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/lib/tinyusb/src/common/tusb_fifo.c.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/aylz/2350/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_67) "Building C object CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/lib/tinyusb/src/common/tusb_fifo.c.o"
 	/usr/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/lib/tinyusb/src/common/tusb_fifo.c.o -MF CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/lib/tinyusb/src/common/tusb_fifo.c.o.d -o CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/lib/tinyusb/src/common/tusb_fifo.c.o -c /root/pico-sdk/lib/tinyusb/src/common/tusb_fifo.c
 
 CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/lib/tinyusb/src/common/tusb_fifo.c.i: cmake_force
@@ -1013,7 +1000,7 @@ CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/lib/tinyusb/src/common/tusb_fifo.
 CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/hardware_pio/pio.c.o: CMakeFiles/fastboot_rebooter.dir/flags.make
 CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/hardware_pio/pio.c.o: /root/pico-sdk/src/rp2_common/hardware_pio/pio.c
 CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/hardware_pio/pio.c.o: CMakeFiles/fastboot_rebooter.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/aylz/rp2040-fastboot-rebooter/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_69) "Building C object CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/hardware_pio/pio.c.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/aylz/2350/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_68) "Building C object CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/hardware_pio/pio.c.o"
 	/usr/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/hardware_pio/pio.c.o -MF CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/hardware_pio/pio.c.o.d -o CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/hardware_pio/pio.c.o -c /root/pico-sdk/src/rp2_common/hardware_pio/pio.c
 
 CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/hardware_pio/pio.c.i: cmake_force
@@ -1029,7 +1016,7 @@ fastboot_rebooter_OBJECTS = \
 "CMakeFiles/fastboot_rebooter.dir/fastboot_rebooter.c.o" \
 "CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_stdlib/stdlib.c.o" \
 "CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/hardware_gpio/gpio.c.o" \
-"CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2040/pico_platform/platform.c.o" \
+"CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2350/pico_platform/platform.c.o" \
 "CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_platform_common/common.c.o" \
 "CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_platform_panic/panic.c.o" \
 "CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/common/hardware_claim/claim.c.o" \
@@ -1058,24 +1045,23 @@ fastboot_rebooter_OBJECTS = \
 "CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/hardware_boot_lock/boot_lock.c.o" \
 "CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_flash/flash.c.o" \
 "CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/hardware_xosc/xosc.c.o" \
-"CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/hardware_divider/divider.S.o" \
+"CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/hardware_divider/divider.c.o" \
 "CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_runtime/runtime.c.o" \
 "CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_runtime_init/runtime_init.c.o" \
 "CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_runtime_init/runtime_init_clocks.c.o" \
 "CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_runtime_init/runtime_init_stack_guard.c.o" \
 "CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_bit_ops/bit_ops_aeabi.S.o" \
-"CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_divider/divider_hardware.S.o" \
-"CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_double/double_aeabi_rp2040.S.o" \
-"CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_double/double_init_rom_rp2040.c.o" \
+"CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_divider/divider_compiler.c.o" \
 "CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_double/double_math.c.o" \
-"CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_double/double_v1_rom_shim_rp2040.S.o" \
-"CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_int64_ops/pico_int64_ops_aeabi.S.o" \
-"CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_float/float_aeabi_rp2040.S.o" \
-"CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_float/float_init_rom_rp2040.c.o" \
+"CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_double/double_aeabi_dcp.S.o" \
+"CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_double/double_fma_dcp.S.o" \
+"CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_double/double_sci_m33.S.o" \
+"CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_double/double_conv_m33.S.o" \
 "CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_float/float_math.c.o" \
-"CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_float/float_v1_rom_shim_rp2040.S.o" \
+"CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_float/float_conv32_vfp.S.o" \
+"CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_float/float_common_m33.S.o" \
+"CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_float/float_sci_m33_vfp.S.o" \
 "CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_malloc/malloc.c.o" \
-"CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_mem_ops/mem_ops_aeabi.S.o" \
 "CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_atomic/atomic.c.o" \
 "CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_cxx_options/new_delete.cpp.o" \
 "CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_standard_binary_info/standard_binary_info.c.o" \
@@ -1102,7 +1088,7 @@ fastboot_rebooter_EXTERNAL_OBJECTS =
 fastboot_rebooter.elf: CMakeFiles/fastboot_rebooter.dir/fastboot_rebooter.c.o
 fastboot_rebooter.elf: CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_stdlib/stdlib.c.o
 fastboot_rebooter.elf: CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/hardware_gpio/gpio.c.o
-fastboot_rebooter.elf: CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2040/pico_platform/platform.c.o
+fastboot_rebooter.elf: CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2350/pico_platform/platform.c.o
 fastboot_rebooter.elf: CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_platform_common/common.c.o
 fastboot_rebooter.elf: CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_platform_panic/panic.c.o
 fastboot_rebooter.elf: CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/common/hardware_claim/claim.c.o
@@ -1131,24 +1117,23 @@ fastboot_rebooter.elf: CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_co
 fastboot_rebooter.elf: CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/hardware_boot_lock/boot_lock.c.o
 fastboot_rebooter.elf: CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_flash/flash.c.o
 fastboot_rebooter.elf: CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/hardware_xosc/xosc.c.o
-fastboot_rebooter.elf: CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/hardware_divider/divider.S.o
+fastboot_rebooter.elf: CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/hardware_divider/divider.c.o
 fastboot_rebooter.elf: CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_runtime/runtime.c.o
 fastboot_rebooter.elf: CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_runtime_init/runtime_init.c.o
 fastboot_rebooter.elf: CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_runtime_init/runtime_init_clocks.c.o
 fastboot_rebooter.elf: CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_runtime_init/runtime_init_stack_guard.c.o
 fastboot_rebooter.elf: CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_bit_ops/bit_ops_aeabi.S.o
-fastboot_rebooter.elf: CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_divider/divider_hardware.S.o
-fastboot_rebooter.elf: CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_double/double_aeabi_rp2040.S.o
-fastboot_rebooter.elf: CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_double/double_init_rom_rp2040.c.o
+fastboot_rebooter.elf: CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_divider/divider_compiler.c.o
 fastboot_rebooter.elf: CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_double/double_math.c.o
-fastboot_rebooter.elf: CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_double/double_v1_rom_shim_rp2040.S.o
-fastboot_rebooter.elf: CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_int64_ops/pico_int64_ops_aeabi.S.o
-fastboot_rebooter.elf: CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_float/float_aeabi_rp2040.S.o
-fastboot_rebooter.elf: CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_float/float_init_rom_rp2040.c.o
+fastboot_rebooter.elf: CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_double/double_aeabi_dcp.S.o
+fastboot_rebooter.elf: CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_double/double_fma_dcp.S.o
+fastboot_rebooter.elf: CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_double/double_sci_m33.S.o
+fastboot_rebooter.elf: CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_double/double_conv_m33.S.o
 fastboot_rebooter.elf: CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_float/float_math.c.o
-fastboot_rebooter.elf: CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_float/float_v1_rom_shim_rp2040.S.o
+fastboot_rebooter.elf: CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_float/float_conv32_vfp.S.o
+fastboot_rebooter.elf: CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_float/float_common_m33.S.o
+fastboot_rebooter.elf: CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_float/float_sci_m33_vfp.S.o
 fastboot_rebooter.elf: CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_malloc/malloc.c.o
-fastboot_rebooter.elf: CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_mem_ops/mem_ops_aeabi.S.o
 fastboot_rebooter.elf: CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_atomic/atomic.c.o
 fastboot_rebooter.elf: CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_cxx_options/new_delete.cpp.o
 fastboot_rebooter.elf: CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/pico_standard_binary_info/standard_binary_info.c.o
@@ -1169,16 +1154,17 @@ fastboot_rebooter.elf: CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/lib/tinyus
 fastboot_rebooter.elf: CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/lib/tinyusb/src/common/tusb_fifo.c.o
 fastboot_rebooter.elf: CMakeFiles/fastboot_rebooter.dir/root/pico-sdk/src/rp2_common/hardware_pio/pio.c.o
 fastboot_rebooter.elf: CMakeFiles/fastboot_rebooter.dir/build.make
-fastboot_rebooter.elf: pico-sdk/src/rp2040/boot_stage2/CMakeFiles/bs2_default_library.dir/bs2_default_padded_checksummed.S.o
-fastboot_rebooter.elf: /root/pico-sdk/src/rp2_common/pico_crt0/rp2040/memmap_default.ld
+fastboot_rebooter.elf: pico-sdk/src/rp2350/boot_stage2/CMakeFiles/bs2_default_library.dir/bs2_default_padded_checksummed.S.o
+fastboot_rebooter.elf: /root/pico-sdk/src/rp2_common/pico_crt0/rp2350/memmap_default.ld
 fastboot_rebooter.elf: CMakeFiles/fastboot_rebooter.dir/link.txt
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir=/home/aylz/rp2040-fastboot-rebooter/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_70) "Linking CXX executable fastboot_rebooter.elf"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir=/home/aylz/2350/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_69) "Linking CXX executable fastboot_rebooter.elf"
 	$(CMAKE_COMMAND) -E cmake_link_script CMakeFiles/fastboot_rebooter.dir/link.txt --verbose=$(VERBOSE)
-	/usr/bin/arm-none-eabi-objdump -h /home/aylz/rp2040-fastboot-rebooter/build/fastboot_rebooter.elf > fastboot_rebooter.dis
-	/usr/bin/arm-none-eabi-objdump -d /home/aylz/rp2040-fastboot-rebooter/build/fastboot_rebooter.elf >> fastboot_rebooter.dis
-	/usr/bin/arm-none-eabi-objcopy -Oihex /home/aylz/rp2040-fastboot-rebooter/build/fastboot_rebooter.elf fastboot_rebooter.hex
-	/usr/bin/arm-none-eabi-objcopy -Obinary /home/aylz/rp2040-fastboot-rebooter/build/fastboot_rebooter.elf fastboot_rebooter.bin
-	/root/pico-sdk/picotool/picotool/picotool uf2 convert --quiet /home/aylz/rp2040-fastboot-rebooter/build/fastboot_rebooter.elf fastboot_rebooter.uf2 --family rp2040
+	/usr/bin/arm-none-eabi-objdump -h /home/aylz/2350/build/fastboot_rebooter.elf > fastboot_rebooter.dis
+	/usr/bin/arm-none-eabi-objdump -d /home/aylz/2350/build/fastboot_rebooter.elf >> fastboot_rebooter.dis
+	/root/pico-sdk/picotool/picotool/picotool coprodis --quiet fastboot_rebooter.dis fastboot_rebooter.dis
+	/usr/bin/arm-none-eabi-objcopy -Oihex /home/aylz/2350/build/fastboot_rebooter.elf fastboot_rebooter.hex
+	/usr/bin/arm-none-eabi-objcopy -Obinary /home/aylz/2350/build/fastboot_rebooter.elf fastboot_rebooter.bin
+	/root/pico-sdk/picotool/picotool/picotool uf2 convert --quiet /home/aylz/2350/build/fastboot_rebooter.elf fastboot_rebooter.uf2 --family rp2350-arm-s --abs-block
 
 # Rule to build all files generated by this target.
 CMakeFiles/fastboot_rebooter.dir/build: fastboot_rebooter.elf
@@ -1189,6 +1175,6 @@ CMakeFiles/fastboot_rebooter.dir/clean:
 .PHONY : CMakeFiles/fastboot_rebooter.dir/clean
 
 CMakeFiles/fastboot_rebooter.dir/depend:
-	cd /home/aylz/rp2040-fastboot-rebooter/build && $(CMAKE_COMMAND) -E cmake_depends "Unix Makefiles" /home/aylz/rp2040-fastboot-rebooter /home/aylz/rp2040-fastboot-rebooter /home/aylz/rp2040-fastboot-rebooter/build /home/aylz/rp2040-fastboot-rebooter/build /home/aylz/rp2040-fastboot-rebooter/build/CMakeFiles/fastboot_rebooter.dir/DependInfo.cmake "--color=$(COLOR)"
+	cd /home/aylz/2350/build && $(CMAKE_COMMAND) -E cmake_depends "Unix Makefiles" /home/aylz/2350 /home/aylz/2350 /home/aylz/2350/build /home/aylz/2350/build /home/aylz/2350/build/CMakeFiles/fastboot_rebooter.dir/DependInfo.cmake "--color=$(COLOR)"
 .PHONY : CMakeFiles/fastboot_rebooter.dir/depend
 
